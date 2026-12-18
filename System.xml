@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<SystemDefinitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<SystemDefinitions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <HangerSpecifications />
   <InsulationSpecification />
   <ChangeSizeSpecification>
     <ChangeSizeSpec Id="1" Unit="IMPERIAL" SystemName="CU Solder Nibco x DI GRV Victaulic" TeeMPipeGreater1="2.5" TeeBPipeMore="2" TeeMPipeGreater2="2" TeeBPipeLess="1.5" />
     <ChangeSizeSpec Id="2" Unit="IMPERIAL" SystemName="QTC BW-Sch40 x CU" TeeMPipeGreater1="2.5" TeeBPipeMore="2" TeeMPipeGreater2="2" TeeBPipeLess="1.5" />
   </ChangeSizeSpecification>
-  <SystemDef name="-----------------OTHER-------------------" type="IMPERIAL" Id="35" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="32" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us" />
-  <SystemDef name="----------------DWV------------------" type="IMPERIAL" Id="24" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="24" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us" />
-  <SystemDef name="-----------PRESSURE PIPE-----------" type="METRIC" Id="1" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="1" HangerDisabledFor="stephen.varner@questec.us" />
-  <SystemDef name="CU Solder Poongsan x CS GRV Victaulic" type="METRIC" Id="8" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="8" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="-----------------OTHER-------------------" type="IMPERIAL" Id="35" InVisibility="" SystemUniqueId="32" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us" />
+  <SystemDef name="----------------DWV------------------" type="IMPERIAL" Id="24" InVisibility="" SystemUniqueId="24" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us" />
+  <SystemDef name="-----------PRESSURE PIPE-----------" type="METRIC" Id="1" SystemUniqueId="1" HangerDisabledFor="stephen.varner@questec.us" />
+  <SystemDef name="CU Solder Poongsan x CS GRV Victaulic" type="METRIC" Id="8" SystemUniqueId="8" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS GRV Victaulic (CU Solder Poongsan x CS GRV Victaulic)" ID="244951836005131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6*,8*,10*,15*,20*,25*,32*,40*,50*,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe grvd\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 Seamless Gr-B Pipe Grv x Grv.RFA" description="" ConnDesc="100" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244951836005131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -1157,7 +1157,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Solder Poongsan x CS GRV Anvil" type="METRIC" Id="9" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="9" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Solder Poongsan x CS GRV Anvil" type="METRIC" Id="9" SystemUniqueId="9" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS GRV Anvil (CU Solder Poongsan x CS GRV Anvil)" ID="244951636005131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="300,250,200,150,125,100,80,65,50*,40*,32*,25*,20*,15*,10*,8*,6*" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe grvd\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 ERW Gr-B Pipe Grv x Grv.RFA" description="" ConnDesc="100" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244951636005131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -2047,7 +2047,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Solder Poongsan x CS GRV Grinnel" type="METRIC" Id="10" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="10" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Solder Poongsan x CS GRV Grinnel" type="METRIC" Id="10" SystemUniqueId="10" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS GRV Grinnel (CU Solder Poongsan x CS GRV Grinnel)" ID="244951636005131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6*,8*,10*,15*,20*,25*,32*,40*,50*,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe grvd\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 ERW Gr-B Pipe Grv x Grv.RFA" description="" ConnDesc="100" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244951636005131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -2907,7 +2907,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Solder Kembla x CS GRV Victaulic" type="METRIC" Id="11" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="11" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Solder Kembla x CS GRV Victaulic" type="METRIC" Id="11" SystemUniqueId="11" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS GRV Victaulic (CU Solder Kembla x CS GRV Victaulic)" ID="244951836005131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6*,8*,10*,15*,20*,25*,32*,40*,50*,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe grvd\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 Seamless Gr-B Pipe Grv x Grv.RFA" description="" ConnDesc="100" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244951836005131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -3887,7 +3887,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Press Pegler x CS GRV Victaulic" type="METRIC" Id="2" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="2" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Press Pegler x CS GRV Victaulic" type="METRIC" Id="2" SystemUniqueId="2" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS GRV Victaulic (CU Solder Pegler x CS GRV Victaulic)" ID="244951836005131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6*,8*,10*,15*,20*,25*,32*,40*,50*,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe grvd\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 Seamless Gr-B Pipe Grv x Grv.RFA" description="" ConnDesc="100" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244951836005131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -4814,7 +4814,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Press Pegler x CS GRV Anvil" type="METRIC" Id="3" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="3" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Press Pegler x CS GRV Anvil" type="METRIC" Id="3" SystemUniqueId="3" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS GRV Anvil (CU Press Pegler x CS GRV Anvil)" ID="244951636005131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6*,8*,10*,15*,20*,25*,32*,40*,50*,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe grvd\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 ERW Gr-B Pipe Grv x Grv.RFA" description="" ConnDesc="100" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244951636005131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -5463,7 +5463,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Press Pegler x CS GRV Grinnel" type="METRIC" Id="4" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="4" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Press Pegler x CS GRV Grinnel" type="METRIC" Id="4" SystemUniqueId="4" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS GRV Grinnel (CU Press Pegler x CS GRV Grinnel)" ID="244950235995131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6*,8*,10*,15*,20*,25*,32*,40*,50*,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe bw\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 ERW Gr-B Pipe BW x BW.RFA" description="" ConnDesc="102" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244950235995131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -6148,7 +6148,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Solder Poongsan x CS BW OneSteel" type="METRIC" Id="12" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="12" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Solder Poongsan x CS BW OneSteel" type="METRIC" Id="12" SystemUniqueId="12" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS BW OneSteel (CU Solder Poongsan x CS BW OneSteel)" ID="244950235995131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6*,8*,10*,15*,20*,25*,32*,40*,50*,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe bw\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 ERW Gr-B Pipe BW x BW.RFA" description="" ConnDesc="102" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244950235995131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -7282,7 +7282,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Press Pegler x CS BW OneSteel" type="METRIC" Id="5" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="5" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Press Pegler x CS BW OneSteel" type="METRIC" Id="5" SystemUniqueId="5" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon Steel" isFitting="True">
       <pipeTypeItems name="CS BW OneSteel (CU Press Pegler x CS BW OneSteel)" ID="244950235995131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6*,8*,10*,15*,20*,25*,32*,40*,50*,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe bw\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 ERW Gr-B Pipe BW x BW.RFA" description="" ConnDesc="102" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244950235995131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -8251,7 +8251,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Solder Poongsan" type="METRIC" Id="13" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="13" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Solder Poongsan" type="METRIC" Id="13" SystemUniqueId="13" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Copper" isFitting="True">
       <pipeTypeItems name="CU Soldered Poogsan" ID="242607819665131" length="19.685039" PreferredJunctionType="Tee" Material="Pongasan Copper" oldMat="" sizeRange="8,10,15,20,25,32,40,50,65,80,100,125,150,200,250" manufacturer="Pongasan" path="\metric\pipes\poongsan\copper pipe soldered\copper\pressure\" icon="M_Pongasan CU Type L Pipe Solder Plain x Solder Plain.RFA" description="" ConnDesc="109" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="242607819665131234" Size="8x8" WeightImperial="0.2800" WeightMetric="0.1900" NominalSizeNPS="8" OrderNumber="N/A" />
@@ -8559,7 +8559,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CU Press Pegler" type="METRIC" Id="6" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="6" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CU Press Pegler" type="METRIC" Id="6" SystemUniqueId="6" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Copper" isFitting="True">
       <pipeTypeItems name="CU Press Pegler" ID="246760645105131" length="19.685039" PreferredJunctionType="Tee" Material="YorkShire Copper" oldMat="" sizeRange="6,8,10,12,15,18,22,28,35,42,54,67*,76*,108*,133*,159*,219*" manufacturer="YorkShire" path="\metric\pipes\yorkshire\cu pressure pipe pe\copper\pressure\" icon="M_YorkShire CU HHR Yorkex Copper Pipe 6m PExPE.RFA" description="" ConnDesc="118" ExtraField="" duplicatefrom="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="">
         <SizeData BDID="246760645105131232" Size="6x6" WeightImperial="0.0611" WeightMetric="0.0910" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -8738,7 +8738,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="PVC-C Solvent Durapipe" type="METRIC" Id="14" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="14" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="PVC-C Solvent Durapipe" type="METRIC" Id="14" SystemUniqueId="14" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="PVC" isFitting="True">
       <pipeTypeItems name="PVC-C Solvent Durapipe" ID="242179216155131" length="16.404199" PreferredJunctionType="Tee" Material="DuraPipe PVC" oldMat="" sizeRange="16,20,25,32,40,50,63,75,90,110,160" manufacturer="DuraPipe" path="\metric\pipes\durapipe\pvc-c pipe solvent\pvc-c\pressure\" icon="M_DuraPipe PVC Pipe PVC Plain x PVC Plain.RFA" description="" ConnDesc="106" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="242179216155131237" Size="16x16" WeightImperial="0.0739" WeightMetric="0.1100" NominalSizeNPS="16" OrderNumber="38560305" />
@@ -8840,7 +8840,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="SS Press Pegler" type="METRIC" Id="7" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="7" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="SS Press Pegler" type="METRIC" Id="7" SystemUniqueId="7" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="SS Press Pegler" ID="244486234155131" length="19.685039" PreferredJunctionType="Tee" Material="Pegler Yorkshire SS-316" oldMat="" sizeRange="15x15,18x18,22x22,28x28,35x35,42x42,54x54" manufacturer="Pegler Yorkshire" path="\metric\pipes\pegler-yorkshire\xpress stainless - tubing pe (m)\stainless steel\pressure\" icon="M_Pegler Yorkshire SS-316 SS610 PE x PE.RFA" description="" ConnDesc="118" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="2444862341551316295" Size="12x12" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="12" OrderNumber="25010" />
@@ -9040,8 +9040,8 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="---------Drainage and Vent---------" type="METRIC" Id="15" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="15" HangerDisabledFor="stephen.varner@questec.us" />
-  <SystemDef name="CI NH Saint Gobain" type="METRIC" Id="16" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="16" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="---------Drainage and Vent---------" type="METRIC" Id="15" SystemUniqueId="15" HangerDisabledFor="stephen.varner@questec.us" />
+  <SystemDef name="CI NH Saint Gobain" type="METRIC" Id="16" SystemUniqueId="16" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Cast Iron" isFitting="True">
       <pipeTypeItems name="CI NH Saint Gobain" ID="244904335745131" length="9.84252" PreferredJunctionType="Tee" Material="M_Saint Gobain CI" oldMat="" sizeRange="50,100,150,200,250,300" manufacturer="Sain Gobain" path="\metric\pipes\saint-gobain\ci dwv pipe plain end\cast iron\dwv\" icon="M_Saint Gobain CI PAM SMU Plain Ended Pipe PE x PE.RFA" description="" ConnDesc="114" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="244904335745131243" Size="50x50" WeightImperial="27.5600" WeightMetric="12.5000" NominalSizeNPS="50" OrderNumber="04001" />
@@ -9212,7 +9212,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="HDPE BW Geberit" type="METRIC" Id="17" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="17" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="HDPE BW Geberit" type="METRIC" Id="17" SystemUniqueId="17" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="HDPE BW Geberit" ID="24913795131" length="16.404199" PreferredJunctionType="Tee" Material="Geberit HDPE" oldMat="" sizeRange="50,56,63,75,90,110,125,160" manufacturer="Geberit" path="\metric\pipes\geberit\hpde drainage pipes\hpde\dwv\" icon="M_Geberit HDPE Pipe BW x BW.RFA" description="" ConnDesc="102" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="24913795131242" Size="40x40" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="40" OrderNumber="360.000.16.0" />
@@ -9330,7 +9330,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CI NH Crevet LN" type="METRIC" Id="18" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="18" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CI NH Crevet LN" type="METRIC" Id="18" SystemUniqueId="18" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Cast Iron" isFitting="True">
       <pipeTypeItems name="CI NH Crevet LN" ID="24678385131" length="9.84252" PreferredJunctionType="Tee" Material="Crevet LN Cast Iron" oldMat="" sizeRange="50,70,100,150,200,250,300" manufacturer="Crevet LN" path="\metric\pipes\crevet ln\drainage pipe\cast iron\dwv\" icon="M_CrevetLN CI Pipe Spg x Spg.RFA" description="" ConnDesc="114" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False">
         <SizeData BDID="24678385131243" Size="50x50" WeightImperial="28.6600" WeightMetric="13.0000" NominalSizeNPS="50" OrderNumber="C804.03278" />
@@ -9486,7 +9486,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="CS THRD ONE STEEL" type="METRIC" Id="19" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="19" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CS THRD ONE STEEL" type="METRIC" Id="19" SystemUniqueId="19" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="M_OneSteel CS Sch40 A53 ERW Gr-B Pipe MPT x MPT" ID="244953036015131" length="9.84252" PreferredJunctionType="Tee" Material="OneSteel Carbon Steel Sch40" oldMat="" sizeRange="6,8,10,15,20,25,32,40,50,65,80,100,125,150,200,250,300" manufacturer="OneSteel" path="\metric\pipes\one steel\ips cs sch 40 pipe thrd\carbon steel\sch40\" icon="M_OneSteel CS Sch40 A53 ERW Gr-B Pipe MPT x MPT.rfa" description="" ConnDesc="104" ExtraField="" duplicatefrom="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="">
         <SizeData BDID="244953036015131232" Size="6x6" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="6" OrderNumber="N/A" />
@@ -9632,7 +9632,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="DH Stainless" type="METRIC" Id="20" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="20" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="DH Stainless" type="METRIC" Id="20" SystemUniqueId="20" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="M_DHS SS-316 Sch10 SA358 Pipe BWxBW" ID="246406443995131" length="9.84252" PreferredJunctionType="Tee" Material="DHS Stainless Steel-316 Sch10" oldMat="" sizeRange="6,8,10,15,20,25,32,40,50,65,80,90,100,125,150,200,250,300,350,400,450,500,600" manufacturer="DHS" path="\metric\pipes\dhs\ss pipe sch 10 bw (m)\stainless steel\sch10\" icon="M_DHS SS-316 Sch10 SA358 Pipe BWxBW.rfa" description="" ConnDesc="102" ExtraField="" duplicatefrom="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="">
         <SizeData BDID="2464064439951311" Size="0.063" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="1/16" NominalSizeDN="3" OrderNumber="N/A" />
@@ -9690,7 +9690,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="Sch 40 Steam" type="METRIC" Id="43" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="1c39c1a4-6f92-436d-9203-96828243be83" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Sch 40 Steam" type="METRIC" Id="43" InVisibility="" IsHangerNeeded="False" SystemUniqueId="1c39c1a4-6f92-436d-9203-96828243be83" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True" />
     <Fittings name="Valves" isValve="True" />
     <Fittings name="Accessories" />
@@ -9698,7 +9698,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Sch 80 BW" type="IMPERIAL" Id="5" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="4f17316a-5296-4799-9f8f-08ccb3ff7512" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="Sch 80 BW" type="IMPERIAL" Id="5" InVisibility="" SystemUniqueId="4f17316a-5296-4799-9f8f-08ccb3ff7512" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Carbon-Steel" isFitting="True">
       <pipeTypeItems name="Pipe, BEVxBEV Sch 80, A53 Type E Gr B" ID="243954329005111" length="21" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 80" oldMat="" sizeRange="0.125*,0.25*,0.375*,0.5*,0.75*,1*,1.25*,1.5*,2,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,24" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs sch 80 pipe bw\carbon steel\sch80\" icon="pipe mill list cs sch 80 a53 erw gr-b pipe bw x bw.rfa" description="Pipe, BEVxBEV Sch 80, A53 Type E Gr B" descriptionType="Pipe, BEVxBEV Sch 80, A53 Type E Gr B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <Param Name="Pipe Wt." Value="" Type="Number" Category="Pipes" Group="Identity Data" GroupParameterUnder="PG_IDENTITY_DATA" IsInstance="True" IsShared="True">
@@ -11320,7 +11320,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="Natural Gas" type="IMPERIAL" Id="11" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="9ca90be5-c965-4675-8881-8d80b1486190" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Natural Gas" type="IMPERIAL" Id="11" InVisibility="" IsHangerNeeded="False" SystemUniqueId="9ca90be5-c965-4675-8881-8d80b1486190" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Threaded" isFitting="True">
       <pipeTypeItems name="Pipe, THDxTHD Sch 40, A53 Type F Gr-B-1" ID="243950228855111" length="20" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 40" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5*,3*,3.5*,4*,5*,6*,8*,10*,12,14*,16*,18*,20*,24*,32*,34*,36*" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs sch 40 pipe thrd\carbon steel\sch40\" icon="pipe mill list cs sch 40 a53 erw gr-b pipe mpt x mpt.rfa" description="Pipe, THDxTHD Sch 40, A53 Type F Gr B" descriptionType="Pipe, THDxTHD Sch 40, A53 Type F Gr B" ConnDesc="104" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395022885511137" Size="0.125x0.125" WeightImperial="0.2500" WeightMetric="0.3721" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -11915,7 +11915,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="CI No-Hub (Vent)" type="IMPERIAL" Id="28" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="3e50436c-4424-43cb-beed-4eedfc10f62e" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="CI No-Hub (Vent)" type="IMPERIAL" Id="28" SystemUniqueId="3e50436c-4424-43cb-beed-4eedfc10f62e" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, CI, No-Hub (Vent)" ID="24207602120235111" length="10" PreferredJunctionType="Tee" Material="" oldMat="" sizeRange="1.5,2,3,4,5,6,8,10,12,15" manufacturer="Charlotte" path="\imperial\pipes\charlotte\ci dwv pipe no-hub\cast iron\dwv\" icon="charlotte ci nh-2 pipe nhxnh.rfa" description="Pipe, CI, No-Hub" descriptionType="Pipe, CI, No-Hub" ConnDesc="114" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="True" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2420760212023511146" Size="1.5x1.5" WeightImperial="2.8500" WeightMetric="1.2927" NominalSizeNPS="1-1/2" NominalSizeDN="40" OrderNumber="NH-2" />
@@ -12696,7 +12696,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="Fuseal Poly Pro, Sch 40, George Fischer" type="IMPERIAL" Id="13" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="4b5a94c4-e059-4420-9ee4-cedc4911fffe" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Fuseal Poly Pro, Sch 40, George Fischer" type="IMPERIAL" Id="13" InVisibility="" IsHangerNeeded="False" SystemUniqueId="4b5a94c4-e059-4420-9ee4-cedc4911fffe" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, Sch 40, George Fischer Poly Pro PPNFR" ID="2475184935111" length="20" PreferredJunctionType="Tee" Material="George Fischer PP" oldMat="" sizeRange="1.5,2,3,4,6,8,10,12,14,16" manufacturer="George Fischer" path="\imperial\pipes\george fischer\fuseal pp sch40 pipe\poly pro\sch40\" icon="george fischer pp sch40 ppnfr pipe pe x pe.rfa" description="Pipe, Sch 40, George Fischer Poly Pro PPNFR" descriptionType="Pipe, Sch 40, George Fischer Poly Pro PPNFR" ConnDesc="120" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False" WeightImperial="6.8000,9.0000,18.8000,26.6000,47.0000,71.6000,134.2000,0.0,0.0,0.0" WeightMetric="3.0840,4.0820,8.5280,12.0660,21.3190,32.4780,60.8730,0.0,0.0,0.0" NominalSizeNPS="1-1/2,2,3,4,6,8,10,12,14,16" NominalSizeDN="40,50,80,100,150,200,250,300,350,400">
         <SizeData BDID="247518493511146" Size="1.5x1.5" WeightImperial="6.8000" WeightMetric="3.0840" NominalSizeNPS="1-1/2" NominalSizeDN="40" OrderNumber="P8004-015AB" />
@@ -13028,8 +13028,8 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="---SV Config ---" type="IMPERIAL" Id="1" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="4ef411ab-c14b-41a0-87aa-c1d0158b00d1" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us" />
-  <SystemDef name="Sch 40 BW New" type="IMPERIAL" Id="3" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="fcf9de0a-f37b-4731-b871-0a68348fcc1d" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="---SV Config ---" type="IMPERIAL" Id="1" InVisibility="" SystemUniqueId="4ef411ab-c14b-41a0-87aa-c1d0158b00d1" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us" />
+  <SystemDef name="Sch 40 BW New" type="IMPERIAL" Id="3" InVisibility="" IsHangerNeeded="False" SystemUniqueId="fcf9de0a-f37b-4731-b871-0a68348fcc1d" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, BEVxBEV Sch 40, A53 Type E Gr B-3" ID="243926029055111" length="20.91667" PreferredJunctionType="Tee" Material="Pipe Mill List CS Std Wt" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,4.5,5,6,7,8,9,10,11,12,14,16,18,20,24,26,28,30,32,34,36,42,48" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs std wt pipe bw\carbon steel\std\" icon="pipe mill list cs std wt a53 erw gr-b pipe bw x bw.rfa" description="*Pipe, Sch 40, A53 Type E Gr B" descriptionType="*Pipe, Sch 40, A53 Type E Gr B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24392602905511137" Size="0.125x0.125" WeightImperial="0.2447" WeightMetric="0.3642" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -13968,7 +13968,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="QTC Hangers" type="IMPERIAL" Id="37" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="9c6aaf2b-4136-4a77-8c9e-d07a0887d829" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="QTC Hangers" type="IMPERIAL" Id="37" InVisibility="" IsHangerNeeded="False" SystemUniqueId="9c6aaf2b-4136-4a77-8c9e-d07a0887d829" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="QTC Hangers" ID="242028231176162211" length="5" PreferredJunctionType="Tee" Material="Generic Pipes Cast Iron" oldMat="" sizeRange="2,3,4,5,6" manufacturer="Generic Pipes" path="\imperial\pipes\generic pipes\ci dwv pipe sv hub\cast iron\dwv\" icon="generic pipes ci pipe x5ft svxsv.rfa" description="*GO to Building Layout or Custom" descriptionType="*GO to Building Layout or Custom" ConnDesc="126" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24202823117616221147" Size="2x2" WeightImperial="21.1300" WeightMetric="9.5845" NominalSizeNPS="2" NominalSizeDN="50" OrderNumber="CI-PIPE-SV" />
@@ -14287,7 +14287,7 @@
           <SizeData BDID="2413068641944361130" Size="20" WeightImperial="106.3000" WeightMetric="48.2170" NominalSizeNPS="20" NominalSizeDN="500" OrderNumber="FIG-255" />
           <SizeData BDID="2413068641944361131" Size="24" WeightImperial="116.8000" WeightMetric="52.9800" NominalSizeNPS="24" NominalSizeDN="600" OrderNumber="FIG-255" />
         </addDefaultItem>
-        <addDefaultItem name="Hanger, Clevis, Anvil Fig 260" isConnCheck="" DisableFor="" fittingType="Normal" position="34" sizeRange="0.5x0.5,0.75x0.75,1x1,1.25x1.25,1.5x1.5,2x2,2.5x2.5,3x3,4x4,5x5,6x6,8x8,10x10,12x12,14x14,16x16,18x18,20x20,24x24,30x30" GasketThickness="" manufacturer="Anvil" path="\imperial\hangers\asc engineered solutions\anvil_cs pipe supports\carbon steel\support" icon="hanger, clevis, anvil fig 260.rfa" UserCustomFamilyID="0" description="Hanger, Clevis, Anvil Fig 260, Plain Finish" descriptionType="Hanger, Clevis, Anvil Fig 260, Plain Finish" angle="90" ConnDesc="" CenterRadius="4.09430021321672E-15" Diameter="0.666666666666667" ExtraField="" csvFileName="" displayPosition="0,0" DispPosition="1" ID="2462262419450QTC" IsAngleChecking="False" isHanger="True" SupportDiscipline="" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False" WeightImperial="" WeightMetric="" NominalSizeNPS="" NominalSizeDN="" />
+        <addDefaultItem name="Hanger, Clevis, Anvil Fig 260" isConnCheck="" DisableFor="" fittingType="Normal" position="34" sizeRange="0.5x0.5,0.75x0.75,1x1,1.25x1.25,1.5x1.5,2x2,2.5x2.5,3x3,4x4,5x5,6x6,8x8,10x10,12x12,14x14,16x16,18x18,20x20,24x24,30x30" GasketThickness="" manufacturer="Anvil" path="\imperial\hangers\asc engineered solutions\anvil_cs pipe supports\carbon steel\support" icon="hanger, clevis, anvil fig 260.rfa" UserCustomFamilyID="0" description="Hanger, Clevis, Anvil Fig 260, Plain Finish" descriptionType="Hanger, Clevis, Anvil Fig 260, Plain Finish" angle="90" ConnDesc="" CenterRadius="4.09430021321672E-15" Diameter="0.666666666666667" ExtraField="" csvFileName="" displayPosition="0,0" DispPosition="1" ID="2462262419450QTC" IsAngleChecking="False" SupportDiscipline="" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False" WeightImperial="" WeightMetric="" NominalSizeNPS="" NominalSizeDN="" />
         <addDefaultItem name="Hanger, Roller Clevis, Cooper B-Line B3110, Plain Finish" isConnCheck="" DisableFor="" fittingType="Normal" position="35" sizeRange="2x2,2.5x2.5,3x3,3.5x3.5,4x4,5x5,6x6,8x8,10x10,12x12,14x14,16x16,18x18,20x20,24x24" GasketThickness="" manufacturer="Cooper B-Line" path="\imperial\hangers\cooper b-line\cs pipe supports\carbon steel\support" icon="hanger, roller clevis, cooper b-line b3110, plain finish.rfa" UserCustomFamilyID="0" description="Hanger, Roller Clevis, Cooper B-Line B3110, Plain Finish" descriptionType="Hanger, Roller Clevis, Cooper B-Line B3110, Plain Finish" angle="90" ConnDesc="" CenterRadius="2.83109048178937E-14" Diameter="1.16666666666667" ExtraField="" csvFileName="" displayPosition="1,0" DispPosition="2" ID="24244886246550QTC" IsAngleChecking="False" isHanger="True" SupportDiscipline="" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False" />
         <addDefaultItem name="Hanger, Clevis, Vee Bottom, Cooper B Line B3106" isConnCheck="" DisableFor="" fittingType="Normal" position="36" sizeRange="0.5x0.5,0.75x0.75,1x1,1.25x1.25,1.5x1.5,2x2,2.5x2.5,3x3,4x4,5x5,6x6,8x8,10x10,12x12,14x14,16x16,18x18,20x20,24x24,30x30" GasketThickness="" manufacturer="Anvil" path="\imperial\hangers\cooper b-line\cs pipe supports\carbon steel\support" icon="hanger, clevis, vee bottom, cooper b line b3106.rfa" UserCustomFamilyID="0" description="Hanger, Clevis, Vee Bottom, Cooper B Line B3106" descriptionType="Hanger, Clevis, Vee Bottom, Cooper B Line B3106" angle="90" ConnDesc="" CenterRadius="0.0347222222222192" Diameter="0.0833333333333333" ExtraField="" csvFileName="" displayPosition="1,1" DispPosition="7" ID="2462262419450QTC" IsAngleChecking="False" isHanger="True" SupportDiscipline="" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False" />
         <addDefaultItem name="Erico CS Model 101 Swivel Loop Hanger CP Finish" isConnCheck="" DisableFor="" fittingType="Normal" position="37" sizeRange="0.5x0.5,0.75x0.75,1x1,1.25x1.25,1.5x1.5,2x2,2.5x2.5,3x3,4x4" GasketThickness="" manufacturer="Erico" path="\imperial\hangers\erico\cs pipe supports\carbon steel\support\" icon="Erico CS Model 101 Swivel Loop Hanger CP Finish.rfa" UserCustomFamilyID="0" description="Hanger, Teardrop, Copper Finish, Erico Model 101" descriptionType="Hanger, Teardrop, Copper Finish, Erico Model 101" angle="90" ConnDesc="" CenterRadius="0" Diameter="0.333333333333333" ExtraField="" csvFileName="" displayPosition="2,0" DispPosition="3" ID="2495261527250911" IsAngleChecking="False" isHanger="True" SupportDiscipline="" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False">
@@ -14318,6 +14318,9 @@
           <SizeData BDID="24255552154585071131" Size="24" WeightImperial="102.5000" WeightMetric="46.4936" NominalSizeNPS="24" NominalSizeDN="600" OrderNumber="177-ZTC-DI-CI" />
           <SizeData BDID="24255552154585071132" Size="30" WeightImperial="186.8000" WeightMetric="84.7319" NominalSizeNPS="30" NominalSizeDN="750" OrderNumber="177-ZTC-DI-CI" />
         </addDefaultItem>
+        <addDefaultItem name="ATKOR Galv-Stl 010N014 Cush-A-Clamp CTS EG Finish" isConnCheck="" DisableFor="" fittingType="Normal" position="42" sizeRange="0.5x0.5" GasketThickness="" manufacturer="Atkore" path="\imperial\hangers\atkore\unistrut_galv-stl pipe supports\galvanized steel\support" icon="atkor galv-stl 010n014 cush-a-clamp cts eg finish.rfa" UserCustomFamilyID="0" description="" descriptionType="" angle="90" ConnDesc="" CenterRadius="0" Diameter="0.0416666666666667" ExtraField="" csvFileName="" displayPosition="3,5" DispPosition="29" ID="242466961442051211" IsAngleChecking="False" SupportDiscipline="" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False">
+          <SizeData BDID="2424669614420512119" Size="0.5" WeightImperial="0.1400" WeightMetric="0.0635" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="010N014" />
+        </addDefaultItem>
       </Normal>
       <Union />
     </Fittings>
@@ -14326,13 +14329,14 @@
         <addDefaultItem name="erico unistrut clamp rigd eg" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="" manufacturer="Erico" path="\imperial\pipeusercustomcontent\unistrut clamps" icon="erico unistrut clamp rigd eg.rfa" Model="RIGD" NominalSize="2" PDFLocation="C:\Users\stephen.QCI\Desktop\Trimble Field Link User Guide v5.0 EN.pdf" GUID="7fa641ba-ee5d-4acf-a6da-ac9c4156920e" Category="Pipe Accessories" UserCustomFamilyID="91307" description="Strut Clamp, IPS" descriptionType="Strut Clamp, IPS" angle="0" ConnDesc="104" ExtraField="" displayPosition="0,0" DispPosition="1" IsSmartFitting="False" />
         <addDefaultItem name="erico unistrut clamp usc eg" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="" manufacturer="Erico" path="\imperial\pipeusercustomcontent\unistrut clamps" icon="erico unistrut clamp usc eg.rfa" Model="USC" NominalSize="2" PDFLocation="C:\Users\stephen.QCI\Desktop\Trimble Field Link User Guide v5.0 EN.pdf" GUID="8aa46db4-373e-4f4f-a5c0-9ef684293176" Category="Pipe Accessories" UserCustomFamilyID="91308" description="Strut Clamp, USC" descriptionType="Strut Clamp, USC" angle="0" ConnDesc="104" ExtraField="" displayPosition="1,0" DispPosition="2" IsSmartFitting="False" />
         <addDefaultItem name="erico unistrut clamp cts copper coated" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="" manufacturer="Erico" path="\imperial\pipeusercustomcontent\unistrut clamps" icon="erico unistrut clamp cts copper coated.rfa" Model="COPC" NominalSize="2" PDFLocation="C:\Users\stephen.QCI\Desktop\Trimble Field Link User Guide v5.0 EN.pdf" GUID="527d5a74-c0b8-4a52-91f0-e17ccba082a2" Category="Pipe Accessories" UserCustomFamilyID="91309" description="Strut Clamp, CTS" descriptionType="Strut Clamp, CTS" angle="0" ConnDesc="104" ExtraField="" displayPosition="2,0" DispPosition="3" IsSmartFitting="False" />
+        <addDefaultItem name="ATKOR Galv-Stl Cush-A-Clamp CTS EG Finish-qtc" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="" manufacturer="ATKOR" path="\imperial\pipeusercustomcontent\unistrut clamps" icon="ATKOR Galv-Stl Cush-A-Clamp CTS EG Finish-qtc.rfa" Model="Cush-A-Clamp" NominalSize="2" PDFLocation="C:\Users\stephen.varner.prv\OneDrive - QuesTec Constructors, Inc\Desktop\FieldLink User Guide v6.9 EN.pdf" GUID="872a9e97-cc03-48ea-9751-cb367504114b" Category="Pipe Accessories" UserCustomFamilyID="0" description="Strut Clamp, Cush CTS" descriptionType="Strut Clamp, Cush CTS" angle="0" ConnDesc="104*104" ExtraField="" displayPosition="4,0" DispPosition="5" IsSmartFitting="False" />
         <addDefaultItem name="Trapeze_Unistrut_Master" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="" manufacturer="Questec" path="\imperial\pipeusercustomcontent" icon="trapeze_unistrut_master.rfa" Model="Trapeze" NominalSize="1.625" PDFLocation="C:\Users\stephen.QCI\Desktop\FieldLink User Guide v6.5 EN.pdf" GUID="d0f8f99a-f3d8-4274-b74e-44121ce08b45" Category="Pipe Accessories" UserCustomFamilyID="94335" description="" descriptionType="" angle="0" ConnDesc="" ExtraField="" displayPosition="3,0" DispPosition="4" IsSmartFitting="False" />
         <addDefaultItem name="trapeze_angle_master_SS Hardware_zz" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="" manufacturer="Questec" path="\imperial\pipeusercustomcontent" icon="trapeze_angle_master_ss hardware_zz.rfa" Model="SS Angle Trapeze" NominalSize="2" PDFLocation="C:\Users\stephen\OneDrive - QuesTec Constructors, Inc\Documents\QTC Material Defaults.pdf" GUID="b4c45567-05cd-43a5-9653-ce82991a5203" Category="Pipe Accessories" UserCustomFamilyID="0" description="" descriptionType="" angle="0" ConnDesc="104*104*104" ExtraField="" displayPosition="1,1" DispPosition="7" IsSmartFitting="False" />
         <addDefaultItem name="trapeze_angle_master" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="" manufacturer="Questec" path="\imperial\pipeusercustomcontent" icon="trapeze_angle_master.rfa" Model="Angle" NominalSize="2x2" PDFLocation="C:\Users\cooper.crane.QCI\DC\ACCDocs\Questec BIM\15007.CL-Sauer Castle\Project Files\Field\BIM Field Drawings\M-200-YD VRFCU  OUTDOOR UNITS.R24.pdf" GUID="bfce3433-beee-45c5-83c8-562a06304e35" Category="Pipe Accessories" UserCustomFamilyID="0" description="" descriptionType="" angle="0" ConnDesc="" ExtraField="" displayPosition="2,1" DispPosition="8" IsSmartFitting="False" />
       </Normal>
     </Fittings>
   </SystemDef>
-  <SystemDef name="SS-304 Stainless Sch 40 SW" type="IMPERIAL" Id="16" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="d98820a8-85a7-4e9e-808f-131877d32261" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="SS-304 Stainless Sch 40 SW" type="IMPERIAL" Id="16" InVisibility="" IsHangerNeeded="False" SystemUniqueId="d98820a8-85a7-4e9e-808f-131877d32261" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="SCH 40 SW" isFitting="True">
       <pipeTypeItems name="Pipe, PLNxPLN Sch 40S ERW, 304 Stainless" ID="245307637385111" length="20" PreferredJunctionType="Tee" Material="Merit Brass SS-304 Sch 40S" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8" manufacturer="Merit Brass" path="\imperial\pipes\merit brass\ss pipe sch 40s bw\stainless steel\sch40s\" icon="merit brass ss-304 sch 40s pipe bw x bw.rfa" description="Pipe, 304 Stainless Sch 40S Type E" descriptionType="Pipe, 304 Stainless Sch 40S Type E" ConnDesc="120" ExtraField="" FlangedType="Flat Face" displayPosition="3,2" DispPosition="14" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24530763738511137" Size="0.125x0.125" WeightImperial="0.2500" WeightMetric="0.1130" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="SCH40S-PIPE" />
@@ -15166,7 +15170,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="SS-304 Stainless Sch 10 BW" type="IMPERIAL" Id="18" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="7dbe52d3-7a87-4b32-9c75-d0b3e46bd12b" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="SS-304 Stainless Sch 10 BW" type="IMPERIAL" Id="18" InVisibility="" IsHangerNeeded="False" SystemUniqueId="7dbe52d3-7a87-4b32-9c75-d0b3e46bd12b" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Sch 10 BW" isFitting="True">
       <pipeTypeItems name="QTC 304 Stainless Sch 10 BW ERW" ID="24213037123695111" length="20" PreferredJunctionType="Tee" Material="Tri Star SS-304" oldMat="" sizeRange="0.125*,0.25*,0.375*,0.5*,0.75*,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,22,24,30" manufacturer="Tri Star" path="\imperial\pipes\tri star\ss pipe sch10s bw\stainless steel\sch10s\" icon="tri star ss304 welded pipe sch10s bwxbw.rfa" description="Pipe, BEVxBEV Sch 10S ERW, 304 Stainless" descriptionType="Pipe, BEVxBEV Sch 10S ERW, 304 Stainless" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False" WeightImperial="0.1880,0.3328,0.4274,0.6773,0.8652,1.4171,1.8220,2.1040,2.6630,3.5640,4.3720,5.0190,5.6660,7.8420,9.3760,13.5250,18.8300,24.3900,27.9900,32.0500,36.1000,46.4900,51.1900,64.0100,99.8500" WeightMetric="0.0852,0.1509,0.1938,0.3072,0.3924,0.6427,0.8264,0.9543,1.2079,1.6166,1.9831,2.2766,2.5700,3.5571,4.2529,6.1348,8.5412,11.0632,12.6961,14.5377,16.3748,21.0877,23.2196,29.0347,45.2916" NominalSizeNPS="1/8,1/4,3/8,1/2,3/4,1,1-1/4,1-1/2,2,2-1/2,3,3-1/2,4,5,6,8,10,12,14,16,18,20,22,24,30" NominalSizeDN="6,8,10,15,20,25,32,40,50,65,80,90,100,125,150,200,250,300,350,400,450,500,550,600,750">
         <SizeData BDID="2421303712369511137" Size="0.125x0.125" WeightImperial="0.1880" WeightMetric="0.0852" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="WELD-PIPE-304-SCH10S" />
@@ -16507,7 +16511,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="PVC Sch 40 Pressure Pipe" type="IMPERIAL" Id="14" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="7ea46ac7-6056-4330-9f8d-a5d51f4bdf5d" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="PVC Sch 40 Pressure Pipe" type="IMPERIAL" Id="14" InVisibility="" SystemUniqueId="7ea46ac7-6056-4330-9f8d-a5d51f4bdf5d" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, PVC Schedule 40 Pressure" ID="242125911234662311" length="10" PreferredJunctionType="Tee" Material="Charlotte PVC Sch40" oldMat="" sizeRange="0.5,0.75,1,1.25,1.5,2,2.5,3,4,5,6,8,10,12,14,16" manufacturer="Charlotte" path="\imperial\pipes\charlotte\pvc sch 40 pipe pe\pvc\sch40\" icon="charlotte pvc sch40 pipe 10 ft pexpe.rfa" description="Pipe, PVC Sch 40 Pressure" descriptionType="Pipe, PVC Sch 40 Pressure" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24212591123466231140" Size="0.5x0.5" WeightImperial="0.1590" WeightMetric="0.0720" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="PVC-4005" />
@@ -17914,7 +17918,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="Class 300 Flange" type="IMPERIAL" Id="19" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="0b6fec2c-305d-4ef8-a733-5c98f8bb451d" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Class 300 Flange" type="IMPERIAL" Id="19" InVisibility="" IsHangerNeeded="False" SystemUniqueId="0b6fec2c-305d-4ef8-a733-5c98f8bb451d" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <Normal>
         <addDefaultItem name="WeldBend CS SchXH RF Weld Neck Flange 300LB FlgdxBW" isConnCheck="" DisableFor="" fittingType="Normal" position="4" sizeRange="0.5x0.5,0.75x0.75,1x1,1.25x1.25,1.5x1.5,2x2,2.5x2.5,3x3,3.5x3.5,4x4,5x5,6x6,8x8,10x10,12x12,14x14,16x16,18x18,20x20,24x24,30x30,36x36,42x42,48x48" GasketThickness="" manufacturer="WeldBend" path="\imperial\pressurefittings\weldbend\cs xh weld ftgs bw\carbon steel\xh\" icon="WeldBend CS SchXH RF Weld Neck Flange 300LB FlgdxBW.rfa" UserCustomFamilyID="0" description="Flange, RF Weld Neck, 300# SchXH CS, Weldbend" descriptionType="Flange, RF Weld Neck, 300# SchXH CS, Weldbend" angle="90" ConnDesc="110*102" CenterRadius="0.791874999999995" Diameter="3" ExtraField="" csvFileName="WeldBend CS SchXH RF Weld Neck Flange 300LB FlgdxBW" displayPosition="0,0" DispPosition="1" ID="24101103597965211" IsAngleChecking="False" ValveType="Weld-Neck" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False">
@@ -18263,7 +18267,7 @@
       </Normal>
     </Fittings>
   </SystemDef>
-  <SystemDef name="Thd MI 150# New" type="IMPERIAL" Id="7" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="True" SystemUniqueId="9614bcbd-de54-4ac3-ac3c-f7a6059c5784" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Thd MI 150# New" type="IMPERIAL" Id="7" InVisibility="" IsHangerNeeded="False" SystemUniqueId="9614bcbd-de54-4ac3-ac3c-f7a6059c5784" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, THDxTHD Sch 40, A53 Type F Gr-B-8" ID="243950228855111" length="20.91667" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 40" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5*,4*,5*,6*,8*,10*,12*,14*,16*,18*,20*,24*,32*,34*,36*" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs sch 40 pipe thrd\carbon steel\sch40\" icon="pipe mill list cs sch 40 a53 erw gr-b pipe mpt x mpt.rfa" description="Pipe, Sch 40, A53 Type F Gr B" descriptionType="Pipe, Sch 40, A53 Type F Gr B" ConnDesc="104" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395022885511137" Size="0.125x0.125" WeightImperial="0.2500" WeightMetric="0.3721" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -18888,7 +18892,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Copper" type="IMPERIAL" Id="10" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="True" SystemUniqueId="c2da7e3c-a80c-42ea-9486-a75e6e98454a" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="Copper" type="IMPERIAL" Id="10" InVisibility="" SystemUniqueId="c2da7e3c-a80c-42ea-9486-a75e6e98454a" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Copper" isFitting="True">
       <pipeTypeItems name="Pipe, Type L Hard Copper-9" ID="2429833185111" length="20" PreferredJunctionType="Tee" Material="Cerro CU" oldMat="" sizeRange="0.25,0.375,0.5,0.625,0.75,1,1.25,1.5,2,2.5,3,3.5*,4,5*,6*,8*" manufacturer="Cerro" path="\imperial\pipes\cerro\copper pipe pressure soldered\copper\pressure\" icon="cerro cu pipe type l hard copper solder x solder.rfa" description="Pipe, Type L Hard Copper" descriptionType="Pipe, Type L Hard Copper" ConnDesc="109" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="242983318511138" Size="0.25x0.25" WeightImperial="0.1200" WeightMetric="0.1700" NominalSizeNPS="1/4" NominalSizeDN="8" OrderNumber="01008" />
@@ -20628,8 +20632,8 @@
       </BreaksInto>
     </Fittings>
   </SystemDef>
-  <SystemDef name="-----------Pressure Pipe-----------" type="IMPERIAL" Id="2" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="913f46c9-6a3a-407b-bc19-1ddf5a0230d4" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us" />
-  <SystemDef name="Thermomters &amp; Gauges" type="IMPERIAL" Id="36" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="b0cf3011-c6a2-4b72-995d-39f56fb39dec" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="-----------Pressure Pipe-----------" type="IMPERIAL" Id="2" InVisibility="" SystemUniqueId="913f46c9-6a3a-407b-bc19-1ddf5a0230d4" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us" />
+  <SystemDef name="Thermomters &amp; Gauges" type="IMPERIAL" Id="36" InVisibility="" SystemUniqueId="b0cf3011-c6a2-4b72-995d-39f56fb39dec" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="VOID" isFitting="True">
       <pipeTypeItems name="Pipe, Type L Hard Copper-10" ID="2429833185111" length="20" PreferredJunctionType="Tee" Material="Cerro CU" oldMat="" sizeRange="0.25,0.375,0.5,0.625,0.75,1,1.25,1.5,2,2.5*,3*,3.5*,4*,5*,6*,8*" manufacturer="Cerro" path="\imperial\pipes\cerro\copper pipe pressure soldered\copper\pressure\" icon="cerro cu pipe type l hard copper solder x solder.rfa" description="Pipe, Type L Hard Copper" descriptionType="Pipe, Type L Hard Copper" ConnDesc="109" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="242983318511138" Size="0.25x0.25" WeightImperial="0.1200" WeightMetric="0.1700" NominalSizeNPS="1/4" NominalSizeDN="8" OrderNumber="01008" />
@@ -21381,7 +21385,7 @@
       <Union />
     </Fittings>
   </SystemDef>
-  <SystemDef name="CPVC Sch 80 Pressure Pipe" type="IMPERIAL" Id="15" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="e6351c2a-dfb2-405c-b804-68080eb331c9" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CPVC Sch 80 Pressure Pipe" type="IMPERIAL" Id="15" InVisibility="" IsHangerNeeded="False" SystemUniqueId="e6351c2a-dfb2-405c-b804-68080eb331c9" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, CPVC Schedule 80 Pressure" ID="247886349265111" length="10" PreferredJunctionType="Tee" Material="Spears CPVC Sch 80" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,4,6,8,10,12,14,16,18,20,24" manufacturer="Spears" path="\imperial\pipes\spears\cpvc sch80 pipe pe\cpvc\sch80\" icon="spears schedule 80 cpvc pipe pexpe.rfa" description="Pipe, CPVC Sch 80 Pressure" descriptionType="Pipe, CPVC Sch 80 Pressure" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="4,2" DispPosition="15" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24788634926511137" Size="0.125x0.125" WeightImperial="0.1000" WeightMetric="0.0450" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="PD-800-001C" />
@@ -21888,7 +21892,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="PVC DWV Charlotte" type="IMPERIAL" Id="33" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="5951ac9c-132f-4f11-a849-291cc5a65d02" HangerDisabledFor="justin.wilburn@questec.us,tony.hagerman@questec.us">
+  <SystemDef name="PVC DWV Charlotte" type="IMPERIAL" Id="33" InVisibility="" IsHangerNeeded="False" SystemUniqueId="5951ac9c-132f-4f11-a849-291cc5a65d02" HangerDisabledFor="justin.wilburn@questec.us,tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, PVC Schedule 40 DWV" ID="24228942131895111" length="20" PreferredJunctionType="Tee" Material="Charlotte PVC Sch40" oldMat="" sizeRange="1.25,1.5,2,3,4,5,6,8,10,12,14,16" manufacturer="Charlotte" path="\imperial\pipes\charlotte\pvc dwv pipe sch40 pe\pvc\sch40\" icon="clt pvc sch40 dwv pipe 20 ft pexpe.rfa" description="Pipe, PVC Sch 40 DWV" descriptionType="Pipe, PVC Sch 40 DWV" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2422894213189511145" Size="1.25x1.25" WeightImperial="0.4240" WeightMetric="0.1920" NominalSizeNPS="1-1/4" NominalSizeDN="32" OrderNumber="PVC-7100-20" />
@@ -22345,7 +22349,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="PVC DWV Charlotte (Vent)" type="IMPERIAL" Id="34" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="9d4620b0-2db7-4a08-b8db-7f4e9fe45ad6" HangerDisabledFor="justin.wilburn@questec.us,tony.hagerman@questec.us">
+  <SystemDef name="PVC DWV Charlotte (Vent)" type="IMPERIAL" Id="34" InVisibility="" IsHangerNeeded="False" SystemUniqueId="9d4620b0-2db7-4a08-b8db-7f4e9fe45ad6" HangerDisabledFor="justin.wilburn@questec.us,tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, PVC Schedule 40 DWV vent" ID="24228942131895111" length="20" PreferredJunctionType="Tee" Material="Charlotte PVC Sch40" oldMat="" sizeRange="1.25,1.5,2,3,4,5,6,8,10,12,14,16" manufacturer="Charlotte" path="\imperial\pipes\charlotte\pvc dwv pipe sch40 pe\pvc\sch40\" icon="clt pvc sch40 dwv pipe 20 ft pexpe.rfa" description="Pipe, PVC Sch 40 DWV" descriptionType="Pipe, PVC Sch 40 DWV" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,4" DispPosition="21" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="True" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2422894213189511145" Size="1.25x1.25" WeightImperial="0.4240" WeightMetric="0.1920" NominalSizeNPS="1-1/4" NominalSizeDN="32" OrderNumber="PVC-7100-20" />
@@ -22645,7 +22649,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Service Weight (Waste)" type="IMPERIAL" Id="29" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="3017fed7-b9cd-4ae9-bc66-7327f0bdbde5" HangerDisabledFor="tony.hagerman@questec.us">
+  <SystemDef name="Service Weight (Waste)" type="IMPERIAL" Id="29" InVisibility="" IsHangerNeeded="False" SystemUniqueId="3017fed7-b9cd-4ae9-bc66-7327f0bdbde5" HangerDisabledFor="tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, Hub and Spigot, CI" ID="24207909120255111" length="10" PreferredJunctionType="Tee" Material="" oldMat="" sizeRange="2,3,4,5,6,8,10,12,15" manufacturer="Charlotte" path="\imperial\pipes\charlotte\ci dwv pipe sv\cast iron\dwv\" icon="charlotte ci sv-3 pipe svxspg.rfa" description="Pipe, Hub and Spigot, CI" descriptionType="Pipe, Hub and Spigot, CI" ConnDesc="127*126" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="True">
         <SizeData BDID="2420790912025511147" Size="2x2" WeightImperial="4.0100" WeightMetric="1.8189" NominalSizeNPS="2" NominalSizeDN="50" OrderNumber="SV-3" />
@@ -23010,7 +23014,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="QTC PVDF Fuseal 2550, Sch 40, George Fischer" type="IMPERIAL" Id="38" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="32950f8b-b6d0-4910-afec-604a5ae874fd" HangerDisabledFor="tony.hagerman@questec.us">
+  <SystemDef name="QTC PVDF Fuseal 2550, Sch 40, George Fischer" type="IMPERIAL" Id="38" InVisibility="" IsHangerNeeded="False" SystemUniqueId="32950f8b-b6d0-4910-afec-604a5ae874fd" HangerDisabledFor="tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="QTC PVDF Fuseal 2550, Sch 40, George Fischer" ID="24224595130085111" length="10" PreferredJunctionType="Tee" Material="" oldMat="" sizeRange="0.5,0.75,1,1.25,1.5,2,2.5,3,4" manufacturer="George Fischer" path="\imperial\pipes\george fischer\sygef pvdf-hp pipe sf\pvdf\pn16\" icon="gf pvdf-hp pn16 pipe pexpe.rfa" description="PVDF, Pipe, Sch 40, George Fischer" descriptionType="PVDF, Pipe, Sch 40, George Fischer" ConnDesc="120" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2422459513008511140" Size="0.5x0.5" WeightImperial="0.4630" WeightMetric="0.2100" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="175-481-203" />
@@ -23174,7 +23178,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="DWV Copper" type="IMPERIAL" Id="30" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="e353d040-d781-4561-a236-d221b2a05f91" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="DWV Copper" type="IMPERIAL" Id="30" InVisibility="" IsHangerNeeded="False" SystemUniqueId="e353d040-d781-4561-a236-d221b2a05f91" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True" />
     <Fittings name="Valves" isValve="True" />
     <Fittings name="Accessories" />
@@ -23182,7 +23186,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Copper - Lead Free (Delete)" type="IMPERIAL" Id="59" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="8d78c1e5-2759-4b76-aece-d0e1161026cd" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="Copper - Lead Free (Delete)" type="IMPERIAL" Id="59" InVisibility="" SystemUniqueId="8d78c1e5-2759-4b76-aece-d0e1161026cd" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Copper" isFitting="True">
       <pipeTypeItems name="Pipe, Type L Hard Copper-11" ID="2429833185111" length="20" PreferredJunctionType="Tee" Material="Cerro CU" oldMat="" sizeRange="0.25,0.375,0.5,0.625,0.75,1,1.25,1.5,2,2.5,3,3.5*,4,5*,6*,8*" manufacturer="Cerro" path="\imperial\pipes\cerro\copper pipe pressure soldered\copper\pressure\" icon="cerro cu pipe type l hard copper solder x solder.rfa" description="Pipe, Type L Hard Copper" descriptionType="Pipe, Type L Hard Copper" ConnDesc="109" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="242983318511138" Size="0.25x0.25" WeightImperial="0.1200" WeightMetric="0.1700" NominalSizeNPS="1/4" NominalSizeDN="8" OrderNumber="01008" />
@@ -25281,7 +25285,7 @@
       </BreaksInto>
     </Fittings>
   </SystemDef>
-  <SystemDef name="FS 3000# THD Forged Steel" type="IMPERIAL" Id="20" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="997d2389-7188-47e0-8e7d-2e9d674822c2" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="FS 3000# THD Forged Steel" type="IMPERIAL" Id="20" InVisibility="" IsHangerNeeded="False" SystemUniqueId="997d2389-7188-47e0-8e7d-2e9d674822c2" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe THDxTHD Sch 80, A106 Seamless Gr B" ID="243956628865111" length="10" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 80" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,24" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs sch 80 pipe thrd\carbon steel\sch80\" icon="pipe mill list cs sch 80 a53 seamless gr-b pipe mpt x mpt.rfa" description="Pipe THDxTHD Sch 80, A106 Seamless Gr B" descriptionType="Pipe THDxTHD Sch 80, A106 Seamless Gr B" ConnDesc="104" ExtraField="" FlangedType="Flat Face" duplicatefrom="Pipe, THDxTHD Sch 80, A53 Seamless Gr-B-2" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395662886511137" Size="0.125x0.125" WeightImperial="0.3200" WeightMetric="0.4763" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -25602,7 +25606,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Sch 40 BW - Seamless" type="IMPERIAL" Id="4" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="47e45dff-728d-42f3-9a9b-3c8221ef29c2" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Sch 40 BW - Seamless" type="IMPERIAL" Id="4" InVisibility="" IsHangerNeeded="False" SystemUniqueId="47e45dff-728d-42f3-9a9b-3c8221ef29c2" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Carbon-Steel" isFitting="True">
       <pipeTypeItems name="Pipe, BEVxBEV Sch 40, A106 Seamless Gr B" ID="243926129055111" length="20" PreferredJunctionType="Tee" Material="Pipe Mill List CS Std Wt" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,4.5,5,6,7,8,9,10,11,12,14,16,18,20,24,26,28,30,32,34,36,42,48" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs std wt pipe bw\carbon steel\std\" icon="pipe mill list cs std wt a53 seamless gr-b pipe bw x bw.rfa" description="*Pipe, Sch 40, A106 Seamless Gr B" descriptionType="*Pipe, Sch 40, A106 Seamless Gr B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" duplicatefrom="Pipe, BEVxBEV Sch 40, A53 Seamless Gr-B-1" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24392612905511137" Size="0.125x0.125" WeightImperial="0.2447" WeightMetric="0.3642" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -26871,7 +26875,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Compass Health Vaccum (Spears PVC)" type="IMPERIAL" Id="39" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="d1ae4de7-5211-4119-b96f-7729ccaca628" HangerDisabledFor="tony.hagerman@questec.us">
+  <SystemDef name="Compass Health Vaccum (Spears PVC)" type="IMPERIAL" Id="39" InVisibility="" IsHangerNeeded="False" SystemUniqueId="d1ae4de7-5211-4119-b96f-7729ccaca628" HangerDisabledFor="tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Compass Health Vaccum (Spears PVC)" ID="2416440797445111" length="10" PreferredJunctionType="Tee" Material="Spears PVC" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,24" manufacturer="Spears" path="\imperial\pipes\spears\pvc sch40 pipe pe\pvc\sch40\" icon="spears pvc sch40 d1785 white pvc pipe pexpe.rfa" description="Spears, Sch 40 PVC, D1785 White Pipe" descriptionType="Spears, Sch 40 PVC, D1785 White Pipe" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="Dental Vacuum" ServiceTypeColor="" SystemClassification="OtherPipe" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="241644079744511140" Size="0.5x0.5" WeightImperial="0.1700" WeightMetric="0.0770" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="PD-400-005" />
@@ -27084,7 +27088,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="ACR Capped &amp; Clean" type="IMPERIAL" Id="40" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="f5e5bfff-4510-48d5-8797-931a4d30655e" HangerDisabledFor="david.scofield@questec.us,stephen.varner@questec.us">
+  <SystemDef name="ACR Capped &amp; Clean" type="IMPERIAL" Id="40" InVisibility="" IsHangerNeeded="False" SystemUniqueId="f5e5bfff-4510-48d5-8797-931a4d30655e" HangerDisabledFor="david.scofield@questec.us,stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="ACR Copper Tube-1" ID="24196873113725111" length="20" PreferredJunctionType="Tee" Material="Mueller-Ind Copper" oldMat="" sizeRange="0.125,0.1875,0.25,0.3125,0.375,0.5,0.625,0.75,0.875,1.125,1.375,1.625" manufacturer="Mueller-Ind" path="\imperial\pipes\mueller-ind\cu acr tube solder\copper\acr\" icon="mueller-ind cu refrigeration soft coil x100ft pexpe.rfa" description="ACR COPPER TUBE                                    REFRIG SIZES" descriptionType="ACR Copper Tubing, Capped &amp; Clean (Pipe Size = O.D.)" ConnDesc="109" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2419687311372511137" Size="0.125x0.125" WeightImperial="0.0350" WeightMetric="0.0160" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="ACR-SOFT-100" />
@@ -27431,7 +27435,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="QTC Sch 80 PVC" type="IMPERIAL" Id="41" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="cb507fdc-5a10-4f46-8549-cefc8a430571" HangerDisabledFor="tony.hagerman@questec.us">
+  <SystemDef name="QTC Sch 80 PVC" type="IMPERIAL" Id="41" InVisibility="" IsHangerNeeded="False" SystemUniqueId="cb507fdc-5a10-4f46-8549-cefc8a430571" HangerDisabledFor="tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="QTC Sch 80 PVC" ID="246784245205111" length="10" PreferredJunctionType="Tee" Material="Spears PVC Sch80" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,4,6,8,10,12,14,16,18,20,24" manufacturer="Spears" path="\imperial\pipes\spears\pvc sch80 pipe pe\pvc\sch80\" icon="spears pvc sch80 industrial pipe length 10 feet pexpe.rfa" description="PVC Sch 80, 10' Pipe, Spears" descriptionType="PVC Sch 80, 10' Pipe, Spears" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24678424520511137" Size="0.125x0.125" WeightImperial="0.0600" WeightMetric="0.0270" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="PD-800-001-10" />
@@ -27766,7 +27770,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="FS 3000# SW Sch 80 Seamless" type="IMPERIAL" Id="23" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="94bf8617-33de-42fe-ac70-ce906a0c6dd2" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="FS 3000# SW Sch 80 Seamless" type="IMPERIAL" Id="23" InVisibility="" IsHangerNeeded="False" SystemUniqueId="94bf8617-33de-42fe-ac70-ce906a0c6dd2" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, PLNxPLN Sch 80, A106 Seamless Gr B" ID="243956628865111" length="10" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 80" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,24" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs sch 80 pipe thrd\carbon steel\sch80\" icon="pipe mill list cs sch 80 a53 seamless gr-b pipe mpt x mpt.rfa" description="Pipe, PLNxPLN Sch 80, A106 Seamless Gr B" descriptionType="Pipe, PLNxPLN Sch 80, A106 Seamless Gr B" ConnDesc="120" ExtraField="" FlangedType="Flat Face" duplicatefrom="Pipe, PLNxPLN Sch 80, A53 Seamless Gr-B" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395662886511137" Size="0.125x0.125" WeightImperial="0.3200" WeightMetric="0.4763" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -28347,7 +28351,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Spears CPVC DWV" type="IMPERIAL" Id="31" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="0176a38e-5cc9-4397-87d8-20a9cf0436a9" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Spears CPVC DWV" type="IMPERIAL" Id="31" InVisibility="" IsHangerNeeded="False" SystemUniqueId="0176a38e-5cc9-4397-87d8-20a9cf0436a9" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Spears CPVC DWV LabWaste" ID="242306814665111" length="10" PreferredJunctionType="Tee" Material="Spears CPVC Sch40" oldMat="" sizeRange="1.5,2,3,4,6,8,10,12,14,16,18,20,24" manufacturer="Spears" path="\imperial\pipes\spears\cpvc labwaste sch40 pipe\cpvc\sch40\" icon="sps cpvc lw labwaste pipe spgxspg.rfa" description="Pipe, CPVC DWV Lab Waste, Spears" descriptionType="Pipe, CPVC DWV Lab Waste, Spears" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,3" DispPosition="16" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24230681466511146" Size="1.5x1.5" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="1-1/2" NominalSizeDN="40" OrderNumber="LW-015" />
@@ -28757,7 +28761,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Spears Low-Extractable" type="IMPERIAL" Id="42" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="5ecae74f-ef06-4327-b503-bf5adc208d3f" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Spears Low-Extractable" type="IMPERIAL" Id="42" InVisibility="" IsHangerNeeded="False" SystemUniqueId="5ecae74f-ef06-4327-b503-bf5adc208d3f" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Spears Low-Extractable" ID="2423624545205111" length="15" PreferredJunctionType="Tee" Material="Spears PVC" oldMat="" sizeRange="0.5,0.75,1,1.25,1.5,2,3,4,6" manufacturer="Spears" path="\imperial\pipes\spears\pvc sch80 pipe pe\pvc\sch80\" icon="sps pvc lxt pipe x15ft sch80 pexpe.rfa" description="" descriptionType="" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="2,5" DispPosition="28" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="242362454520511140" Size="0.5x0.5" WeightImperial="0.2130" WeightMetric="0.0970" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="LXT-005" />
@@ -28839,7 +28843,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Carriers" type="IMPERIAL" Id="43" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="744e94be-7802-4d41-a24e-268cb1f56f8e" HangerDisabledFor="justin.wilburn@questec.us">
+  <SystemDef name="Carriers" type="IMPERIAL" Id="43" InVisibility="" IsHangerNeeded="False" SystemUniqueId="744e94be-7802-4d41-a24e-268cb1f56f8e" HangerDisabledFor="justin.wilburn@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <Normal>
         <addDefaultItem name="Zurn CI Z1201-ND4 Adj Horz Closet Carrier NHxNHxNH" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="4x4x4x4" GasketThickness="" manufacturer="Zurn" path="\imperial\equipment\zurn\ci adjustable closet carrier nh\cast iron\dwv\" icon="Zurn CI Z1201-ND4 Adj Horz Closet Carrier NHxNHxNH.rfa" UserCustomFamilyID="0" description="Closet Carrier - Zurn CI Z1201-ND4, Double" descriptionType="Closet Carrier - Zurn CI Z1201-ND4, Double" angle="90" ConnDesc="114*114*114" CenterRadius="0.735168749524939" Diameter="0.333333333333333" ExtraField="" csvFileName="" displayPosition="0,0" DispPosition="1" ID="24121009705232211" IsAngleChecking="False" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False" />
@@ -28915,7 +28919,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="SS VIC PRESS" type="IMPERIAL" Id="44" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="0d270d72-371a-4ee7-b7eb-9068c9b92b80" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="SS VIC PRESS" type="IMPERIAL" Id="44" InVisibility="" IsHangerNeeded="False" SystemUniqueId="0d270d72-371a-4ee7-b7eb-9068c9b92b80" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <Elbow>
         <addDefaultItem name="Victaulic SS-304 Style 590 90 Elbow Grade E O-Ring P x P" isConnCheck="" DisableFor="" fittingType="Elbow" position="1" sizeRange="0.5x0.5,0.75x0.75,1x1,1.5x1.5,2x2" GasketThickness="" manufacturer="Victaulic" path="\imperial\pressurefittings\victaulic\-ss304 pressfit ftgs type-e\stainless steel\300#\" icon="Victaulic SS-304 Style 590 90 Elbow Grade E O-Ring P x P.rfa" UserCustomFamilyID="0" description="" descriptionType="" angle="90" ConnDesc="119*119" CenterRadius="0.531666666666666" Diameter="0.166666666666667" ExtraField="" csvFileName="Victaulic SS-304 Style 590 90 Elbow Grade E O-Ring P x P" displayPosition="2,0" DispPosition="3" ID="243640126043711" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False">
@@ -28985,7 +28989,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="AOD Steam Valves" type="IMPERIAL" Id="45" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="c154557b-ffe0-4cf6-99c7-66951346076f" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="AOD Steam Valves" type="IMPERIAL" Id="45" InVisibility="" IsHangerNeeded="False" SystemUniqueId="c154557b-ffe0-4cf6-99c7-66951346076f" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <Valves>
         <addDefaultItem name="Keckley CI Class 125 A-7 Y-Strainer FlgdxFlgd" isConnCheck="" DisableFor="" fittingType="Valves" position="1" sizeRange="" manufacturer="Keckley" path="\imperial\accessories\keckley\ci strainers 125 flgd\cast iron\150#\" icon="Keckley CI Class 125 A-7 Y-Strainer FlgdxFlgd.rfa" GUID="1287bbb0-84fb-46d8-8ea4-04a07644be52" UserCustomFamilyID="0" description="" descriptionType="" angle="90" ConnDesc="110*110*110*110" CenterRadius="0.355542670122418" Diameter="0.0208333333333333" ExtraField="" csvFileName="Keckley CI Class 125 A-7 Y-Strainer FlgdxFlgd" displayPosition="0,0" DispPosition="1" ID="2414274563234611" IsAngleChecking="False" ValveType="Weld-Neck" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False">
@@ -29098,7 +29102,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Ductile Iron" type="IMPERIAL" Id="46" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="3f934a20-19f8-46ea-b586-5a554693be2c" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Ductile Iron" type="IMPERIAL" Id="46" InVisibility="" IsHangerNeeded="False" SystemUniqueId="3f934a20-19f8-46ea-b586-5a554693be2c" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="DI-Pipe" ID="2410162560025111" length="19.5" PreferredJunctionType="Tee" Material="US Pipe Ductile Iron" oldMat="" sizeRange="3,4,6,8,10,12,14*,16*,18*,20*,24*,30*,36*,42*,48*,54*,60*,64*" manufacturer="US Pipe" path="\imperial\pipes\us pipe\dips c115 pipe class 125 flgd\ductile iron\125#\" icon="us pipe di class 125 c115 pipe flgdxflgd.rfa" description="" descriptionType="" ConnDesc="110" ExtraField="" FlangedType="Flat Face" displayPosition="3,0" DispPosition="4" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="241016256002511151" Size="4x4" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="4" NominalSizeDN="100" OrderNumber="N/A" />
@@ -29498,7 +29502,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Victaulic" type="IMPERIAL" Id="12" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="f250cb57-1343-48f7-8c3a-2415d73f5f40" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="Victaulic" type="IMPERIAL" Id="12" InVisibility="" SystemUniqueId="f250cb57-1343-48f7-8c3a-2415d73f5f40" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Carbon-Steel" isFitting="True">
       <pipeTypeItems name="Pipe, BEVxBEV Sch 40, A53 Type E Gr B-1" ID="243926029055111" length="21" PreferredJunctionType="Tee" Material="Pipe Mill List CS Std Wt" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,4.5,5,6,7,8,9,10,11,12,14,16,18,20,24,26,28,30,32,34,36,42,48" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs std wt pipe bw\carbon steel\std\" icon="pipe mill list cs std wt a53 erw gr-b pipe bw x bw.rfa" description="*Pipe, Sch 40, A53 Type E Gr B" descriptionType="*Pipe, Sch 40, A53 Type E Gr B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24392602905511137" Size="0.125x0.125" WeightImperial="0.2447" WeightMetric="0.3642" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -31634,7 +31638,7 @@
       <Union />
     </Fittings>
   </SystemDef>
-  <SystemDef name="THD MI 150# - Seamless" type="IMPERIAL" Id="8" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="eca46996-f1e7-4a80-8618-ba0d19c23647" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="THD MI 150# - Seamless" type="IMPERIAL" Id="8" InVisibility="" SystemUniqueId="eca46996-f1e7-4a80-8618-ba0d19c23647" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Threaded" isFitting="True">
       <pipeTypeItems name="Pipe, Sch 80, A106 Seamless Gr B-2" ID="243956828865111" length="10" PreferredJunctionType="Tee" Material="Mill list CS Sch80" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs sch 80 pipe thrd\carbon steel\sch80\" icon="mill list cs sch80 sa106 grade b seamless blk pipe mptxmpt.rfa" description="Pipe, Sch 80, A106 Seamless Gr B" descriptionType="Pipe, Sch 80, A106 Seamless Gr B" ConnDesc="104" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395682886511137" Size="0.125x0.125" WeightImperial="0.3200" WeightMetric="0.4763" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -33667,7 +33671,7 @@
       <Union />
     </Fittings>
   </SystemDef>
-  <SystemDef name="THD CI Class 125 - Seamless" type="IMPERIAL" Id="9" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="f98c9321-ab2b-45aa-b1ed-59b16ff1dd60" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="THD CI Class 125 - Seamless" type="IMPERIAL" Id="9" InVisibility="" SystemUniqueId="f98c9321-ab2b-45aa-b1ed-59b16ff1dd60" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Threaded" isFitting="True">
       <pipeTypeItems name="Pipe, Sch 80, A106 Seamless Gr B-3" ID="243956828865111" length="20.91667" PreferredJunctionType="Tee" Material="Mill list CS Sch80" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs sch 80 pipe thrd\carbon steel\sch80\" icon="mill list cs sch80 sa106 grade b seamless blk pipe mptxmpt.rfa" description="Pipe, Sch 80, A106 Seamless Gr B" descriptionType="Pipe, Sch 80, A106 Seamless Gr B" ConnDesc="104" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395682886511137" Size="0.125x0.125" WeightImperial="0.3200" WeightMetric="0.4763" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -35809,7 +35813,7 @@
       <Union />
     </Fittings>
   </SystemDef>
-  <SystemDef name="CI No-Hub" type="IMPERIAL" Id="27" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="True" SystemUniqueId="bf2861fd-282c-4ef8-86bd-a57b6c50cffb" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="CI No-Hub" type="IMPERIAL" Id="27" InVisibility="" IsHangerNeeded="False" SystemUniqueId="bf2861fd-282c-4ef8-86bd-a57b6c50cffb" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, CI No-Hub" ID="24207602120235111" length="10" PreferredJunctionType="Tee" Material="" oldMat="" sizeRange="1.5,2,3,4,5,6,8,10,12,15" manufacturer="Charlotte" path="\imperial\pipes\charlotte\ci dwv pipe no-hub\cast iron\dwv\" icon="charlotte ci nh-2 pipe nhxnh.rfa" description="Pipe, CI No-Hub" descriptionType="Pipe, CI No Hub" ConnDesc="114" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2420760212023511146" Size="1.5x1.5" WeightImperial="2.8500" WeightMetric="1.2927" NominalSizeNPS="1-1/2" NominalSizeDN="40" OrderNumber="NH-2" />
@@ -36294,7 +36298,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="American Royal" type="IMPERIAL" Id="47" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="6d84d6a8-c320-4781-be3e-b87bec0d54f0" HangerDisabledFor="justin.wilburn@questec.us">
+  <SystemDef name="American Royal" type="IMPERIAL" Id="47" InVisibility="" IsHangerNeeded="False" SystemUniqueId="6d84d6a8-c320-4781-be3e-b87bec0d54f0" HangerDisabledFor="justin.wilburn@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pex Tube - Blue" ID="24209354121165111" length="100" PreferredJunctionType="Tee" Material="" oldMat="" sizeRange="0.25*,0.375*,0.5,0.75,1,1.25*,1.5*,2*" manufacturer="Zurn" path="\imperial\pipes\zurn\pe zurnpex tube pex\polyethylene\tubing\" icon="zurn pe q_p pex tube blue pexxpex.rfa" description="" descriptionType="" ConnDesc="124" ExtraField="" FlangedType="Flat Face" displayPosition="1,0" DispPosition="2" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="Domestic Cold Water" ServiceTypeColor="" SystemClassification="DomesticColdWater" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2420935412116511138" Size="0.25x0.25" WeightImperial="0.0306" WeightMetric="0.0138" NominalSizeNPS="1/4" NominalSizeDN="8" OrderNumber="Q1P-BLUE" />
@@ -36450,7 +36454,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="SS-304 Stainless Steel Sch 40 A312 BW" type="IMPERIAL" Id="17" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="bf1065cc-4618-4c05-ae19-9ec48d49dcd6" HangerDisabledFor="justin.wilburn@questec.us">
+  <SystemDef name="SS-304 Stainless Steel Sch 40 A312 BW" type="IMPERIAL" Id="17" InVisibility="" IsHangerNeeded="False" SystemUniqueId="bf1065cc-4618-4c05-ae19-9ec48d49dcd6" HangerDisabledFor="justin.wilburn@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="SS-304 Stainless Steel Sch 40 BW" ID="24131172228565711" length="20" PreferredJunctionType="Tee" Material="Alaskan Copper SS-304" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,40,42,48" manufacturer="Alaskan Copper" path="\imperial\pipes\alaskan copper\ss sch40s bw pipe\stainless steel\sch40s\" icon="alaskan copper ss-304 sch40s a312 pipe bwxbw.rfa" description="*Pipe, SS-304 Stainless Steel Sch 40 A312, BEV x BEV" descriptionType="*Pipe, SS-304 Stainless Steel Sch 40 A312, BEV x BEV" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2413117222856571137" Size="0.125x0.125" WeightImperial="0.2500" WeightMetric="0.1130" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="A312-SCH40S" />
@@ -37311,7 +37315,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="DS 150 Weld (Hydronic)" type="IMPERIAL" Id="48" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="bb9e003a-7262-4e43-b76b-7f2cbb417c0d" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us,david.scofield@questec.us">
+  <SystemDef name="DS 150 Weld (Hydronic)" type="IMPERIAL" Id="48" InVisibility="" SystemUniqueId="bb9e003a-7262-4e43-b76b-7f2cbb417c0d" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us,david.scofield@questec.us">
     <Fittings name="Carbon-Steel" isFitting="True">
       <pipeTypeItems name="Pipe, BEVxBEV Sch 40, A53 Type E Gr B-2" ID="243926029055111" length="20.91667" PreferredJunctionType="Tee" Material="Pipe Mill List CS Std Wt" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,4.5,5,6,7,8,9,10,11,12,14,16,18,20,24,26,28,30,32,34,36,42,48" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs std wt pipe bw\carbon steel\std\" icon="pipe mill list cs std wt a53 erw gr-b pipe bw x bw.rfa" description="*Pipe, Sch 40, A53 Type E Gr B" descriptionType="*Pipe, Sch 40, A53 Type E Gr B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24392602905511137" Size="0.125x0.125" WeightImperial="0.2447" WeightMetric="0.3642" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -41163,7 +41167,7 @@
       <Valves />
     </Fittings>
   </SystemDef>
-  <SystemDef name="Murr" type="IMPERIAL" Id="49" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="289faeb3-6d09-4d5b-9b38-53222f93f3f2" HangerDisabledFor="tony.hagerman@questec.us">
+  <SystemDef name="Murr" type="IMPERIAL" Id="49" InVisibility="" IsHangerNeeded="False" SystemUniqueId="289faeb3-6d09-4d5b-9b38-53222f93f3f2" HangerDisabledFor="tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <Normal>
         <addDefaultItem name="JR Smith CI 3150Y Floor Drain NH" isConnCheck="" DisableFor="" fittingType="Normal" position="1" sizeRange="2,3,4" GasketThickness="" manufacturer="JR Smith" path="\imperial\drainagefittings\jr smith\ci floor drain no-hub\cast iron\dwv\" icon="JR Smith CI 3150Y Floor Drain NH.rfa" UserCustomFamilyID="0" description="" descriptionType="" angle="90" ConnDesc="114" CenterRadius="0.947916666666265" Diameter="0.166666666666667" ExtraField="" csvFileName="" displayPosition="0,0" DispPosition="1" ID="241784031019631711" IsAngleChecking="False" IsPressedCollar="False" IsValveGasket="True" IsAllowSlope="False" IsSmartFitting="False">
@@ -41192,7 +41196,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Aquatherm Green" type="IMPERIAL" Id="50" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="24b5f768-b011-4592-a343-e7b28e2b593b" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Aquatherm Green" type="IMPERIAL" Id="50" InVisibility="" IsHangerNeeded="False" SystemUniqueId="24b5f768-b011-4592-a343-e7b28e2b593b" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Aquatherm Green" ID="2412016370055111" length="19" PreferredJunctionType="Tee" Material="Aquatherm PP-R" oldMat="" sizeRange="1,1.25,1.5,2,2.5,3,4,6,8,10,12" manufacturer="Aquatherm" path="\imperial\pipes\aquatherm\pp-r green pipes pe\poly pro\pressure\" icon="aquatherm pp-r green pipe sdr 11s 19ft pexpe.rfa" description="" descriptionType="Pipe, Aquatherm Green SDR 11S 19ft" ConnDesc="129" ExtraField="" FlangedType="Flat Face" displayPosition="3,0" DispPosition="4" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="241201637005511144" Size="1x1" WeightImperial="0.1800" WeightMetric="0.0820" NominalSizeNPS="1" NominalSizeDN="25" OrderNumber="1014032910" />
@@ -41234,7 +41238,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Aquatherm Blue" type="IMPERIAL" Id="51" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="61c40913-7936-4d43-ac29-d91dfe193443" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Aquatherm Blue" type="IMPERIAL" Id="51" InVisibility="" IsHangerNeeded="False" SystemUniqueId="61c40913-7936-4d43-ac29-d91dfe193443" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Aquatherm Blue" ID="2419229470045111" length="19" PreferredJunctionType="Tee" Material="Aquatherm PP-R" oldMat="" sizeRange="1,1.25,1.5,2,2.5,3,3.5,4,6,8,10,12,14" manufacturer="Aquatherm" path="\imperial\pipes\aquatherm\pp-r blue pipes pe\poly pro\pressure\" icon="aquatherm pp-r blue pipe sdr 9 mf 19ft pexpe.rfa" description="" descriptionType="Pipe, Aquatherm Blue SDR 9 19ft" ConnDesc="129" ExtraField="" FlangedType="Flat Face" displayPosition="4,0" DispPosition="5" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="241922947004511144" Size="1x1" WeightImperial="0.2200" WeightMetric="0.1000" NominalSizeNPS="1" NominalSizeDN="25" OrderNumber="2013032110" />
@@ -41284,7 +41288,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="DS S/80 BW x 300# Thd" type="IMPERIAL" Id="52" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="dbb2548c-f741-49b7-a657-034159ead404" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us,david.scofield@questec.us">
+  <SystemDef name="DS S/80 BW x 300# Thd" type="IMPERIAL" Id="52" InVisibility="" SystemUniqueId="dbb2548c-f741-49b7-a657-034159ead404" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us,david.scofield@questec.us">
     <Fittings name="Carbon-Steel" isFitting="True">
       <pipeTypeItems name="Pipe, BEV x BEV, Sch 80 Seamless, A106B-1" ID="243954029005111" length="20" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 80" oldMat="" sizeRange="0.125*,0.25*,0.375*,0.5*,0.75*,1*,1.25*,1.5*,2*,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,24" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs sch 80 pipe bw\carbon steel\sch80\" icon="pipe mill list cs sch 80 a106 seamless gr-b pipe bw x bw.rfa" description="" descriptionType="Pipe, BEV x BEV, Sch 80 Seamless, A106B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395402900511137" Size="0.125x0.125" WeightImperial="0.3145" WeightMetric="0.4681" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -43457,7 +43461,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="DI Flanged Star Pipe" type="IMPERIAL" Id="53" InVisibility="stephen.varner@questec.us" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="bd356f5c-1f95-4594-97b0-0ad7d8a922d2" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us,david.scofield@questec.us">
+  <SystemDef name="DI Flanged Star Pipe" type="IMPERIAL" Id="53" InVisibility="stephen.varner@questec.us" SystemUniqueId="bd356f5c-1f95-4594-97b0-0ad7d8a922d2" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us,david.scofield@questec.us">
     <Fittings name="Ductile-Iron" isFitting="True">
       <pipeTypeItems name="DI Flanged" ID="2410162560025111" length="18.5" PreferredJunctionType="Tee" Material="US Pipe Ductile Iron" oldMat="" sizeRange="4,6,8,10,12,14,16,18,20,24,30,36,42,48,54,60,64" manufacturer="US Pipe" path="\imperial\pipes\us pipe\dips c115 pipe class 125 flgd\ductile iron\125#\" icon="us pipe di class 125 c115 pipe flgdxflgd.rfa" description="Pipe, Ductile Iron wFlgd Ends, 150#" descriptionType="Pipe, Ductile Iron wFlgd Ends, 150#" ConnDesc="110" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="241016256002511151" Size="4x4" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="4" NominalSizeDN="100" OrderNumber="N/A" />
@@ -44588,7 +44592,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="Swaglock" type="IMPERIAL" Id="54" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="143e1755-e8bf-491d-aa53-7fc8ac6a73f5" HangerDisabledFor="david.scofield@questec.us">
+  <SystemDef name="Swaglock" type="IMPERIAL" Id="54" InVisibility="" IsHangerNeeded="False" SystemUniqueId="143e1755-e8bf-491d-aa53-7fc8ac6a73f5" HangerDisabledFor="david.scofield@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Swaglock" ID="244194031405111" length="20" PreferredJunctionType="Tee" Material="Swagelok SS-304" oldMat="" sizeRange="0.25,0.375,0.5" manufacturer="SwageLok" path="\imperial\pipes\swagelok\ss304 instrumentation tubing (fs)\stainless steel\pressure\" icon="swagelok ss-304 seamless tube bwxbw.rfa" description="" descriptionType="SS Tubing, Lab Vacuum" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24419403140511138" Size="0.25x0.25" WeightImperial="0.0800" WeightMetric="0.1191" NominalSizeNPS="1/4" NominalSizeDN="8" OrderNumber="304L-T4-S-035-20" />
@@ -44670,7 +44674,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Tylok" type="IMPERIAL" Id="55" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="251bb5dd-52ef-437c-a262-dc839b422909" HangerDisabledFor="david.scofield@questec.us">
+  <SystemDef name="Tylok" type="IMPERIAL" Id="55" InVisibility="" IsHangerNeeded="False" SystemUniqueId="251bb5dd-52ef-437c-a262-dc839b422909" HangerDisabledFor="david.scofield@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Tylok" ID="242370521364865711" length="20" PreferredJunctionType="Tee" Material="" oldMat="" sizeRange="0.0625,0.125,0.1875,0.25,0.3125,0.375,0.5,0.625,0.75,0.875,1,1.125" manufacturer="Tylok" path="\imperial\pipes\tylok\ss304 tubes pe\stainless steel\tubing\" icon="tylok t-035-s-304 seamless tube pexpe.rfa" description="" descriptionType="" ConnDesc="127" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2423705213648657114895" Size="0.063x0.063" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="1/16" NominalSizeDN="3" OrderNumber="1-T-035-S-304" />
@@ -44784,7 +44788,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Troop A Valves" type="IMPERIAL" Id="56" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="66e15b46-2e8e-442e-bf48-24fb0f37838c" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Troop A Valves" type="IMPERIAL" Id="56" InVisibility="" IsHangerNeeded="False" SystemUniqueId="66e15b46-2e8e-442e-bf48-24fb0f37838c" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <Valves>
         <addDefaultItem name="nibco di ld-2000 butterfly valve w lever handle qtc" isConnCheck="" DisableFor="" fittingType="Valves" position="1" sizeRange="2x2,2.5x2.5,3x3,4x4,5x5,6x6" manufacturer="Nibco" path="\imperial\valves\nibco\200 psi ductile iron butterfly vlv flg\ductile iron\200 psi" icon="nibco di ld-2000 butterfly valve w lever handle qtc.rfa" GUID="73fcb25c-e984-44b7-91fe-3756fb8522b0" UserCustomFamilyID="0" description="Valve-Butterfly, 200# DI, Nibco LD-2000" descriptionType="Valve-Butterfly, 200# DI, Nibco LD-2000" angle="90" ConnDesc="110*110" CenterRadius="0.0703333333331829" Diameter="0.166666666666667" ExtraField="" csvFileName="Nibco DI LD-2000 Butterfly Valve Flgd x Flgd" displayPosition="0,0" DispPosition="1" ID="2430412444qtc" IsAngleChecking="False" ValveType="Weld-Neck" IsPressedCollar="False" IsValveGasket="False" IsAllowSlope="False" IsSmartFitting="False" />
@@ -44854,7 +44858,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Spears LE" type="IMPERIAL" Id="57" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="e9d3c8b8-cd92-4ddc-afdd-0567d146a1ba" HangerDisabledFor="david.scofield@questec.us">
+  <SystemDef name="Spears LE" type="IMPERIAL" Id="57" InVisibility="" IsHangerNeeded="False" SystemUniqueId="e9d3c8b8-cd92-4ddc-afdd-0567d146a1ba" HangerDisabledFor="david.scofield@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Spears Low-Extractable-1" ID="2423624545205111" length="15" PreferredJunctionType="Tee" Material="Spears PVC" oldMat="" sizeRange="0.5,0.75,1,1.25,1.5,2,3,4,6" manufacturer="Spears" path="\imperial\pipes\spears\pvc sch80 pipe pe\pvc\sch80\" icon="sps pvc lxt pipe x15ft sch80 pexpe.rfa" description="" descriptionType="" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="3,2" DispPosition="14" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="242362454520511140" Size="0.5x0.5" WeightImperial="0.2130" WeightMetric="0.0970" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="LXT-005" />
@@ -45353,7 +45357,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="PVC Stock" type="IMPERIAL" Id="25" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="True" SystemUniqueId="87435bf3-23f5-49c0-9f77-a52c94861dbf" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="PVC Stock" type="IMPERIAL" Id="25" InVisibility="" IsHangerNeeded="False" SystemUniqueId="87435bf3-23f5-49c0-9f77-a52c94861dbf" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, PVC Sch 40 DWV Stock" ID="24228942131895111" length="20" PreferredJunctionType="Tee" Material="Charlotte PVC Sch40" oldMat="" sizeRange="1.25,1.5,2,3,4,5,6,8,10,12,14,16" manufacturer="Charlotte" path="\imperial\pipes\charlotte\pvc dwv pipe sch40 pe\pvc\sch40\" icon="clt pvc sch40 dwv pipe 20 ft pexpe.rfa" description="Pipe, PVC Sch 40 DWV" descriptionType="Pipe, PVC Sch 40 DWV" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2422894213189511145" Size="1.25x1.25" WeightImperial="0.4240" WeightMetric="0.1920" NominalSizeNPS="1-1/4" NominalSizeDN="32" OrderNumber="PVC-7100-20" />
@@ -45428,7 +45432,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="George Fischer Progef PN 10 PP" type="IMPERIAL" Id="58" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="fdb1f0f9-86f6-47e6-8e39-59181a8e0b17" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="George Fischer Progef PN 10 PP" type="IMPERIAL" Id="58" InVisibility="" IsHangerNeeded="False" SystemUniqueId="fdb1f0f9-86f6-47e6-8e39-59181a8e0b17" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="*Pipe, PN 10 Standard PP" ID="24256395155145111" length="16.4166666666667" PreferredJunctionType="Tee" Material="" oldMat="" sizeRange="0.5,0.75,1,1.25,1.5,2,2.5,3,4,4.5,5,6,7,8,9,10,11,12,14,16" manufacturer="George Fischer" path="\imperial\pipes\george fischer\progef pp-h pipes b-fusion\poly pro\pressure\" icon="gf pp-h 167-481-7 plus pipe sdr11 fuswxfusw.rfa" description="*Pipe, PN 10 Standard PP" descriptionType="*Pipe, PN 10 Standard PP" ConnDesc="122" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2425639515514511140" Size="0.5x0.5" WeightImperial="0.2359" WeightMetric="0.1069" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="167-481-711" />
@@ -45880,7 +45884,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Spears CPVC (VENT)" type="IMPERIAL" Id="32" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="c807dc68-653c-4d8f-b252-470c99b79d48" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Spears CPVC (VENT)" type="IMPERIAL" Id="32" InVisibility="" IsHangerNeeded="False" SystemUniqueId="c807dc68-653c-4d8f-b252-470c99b79d48" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Spears CPVC DWV LabWaste-1" ID="242306814665111" length="10" PreferredJunctionType="Tee" Material="Spears CPVC Sch40" oldMat="" sizeRange="1.5,2,3,4,6,8,10,12,14,16,18,20,24" manufacturer="Spears" path="\imperial\pipes\spears\cpvc labwaste sch40 pipe\cpvc\sch40\" icon="sps cpvc lw labwaste pipe spgxspg.rfa" description="Pipe, CPVC DWV Lab Waste, Spears" descriptionType="Pipe, CPVC DWV Lab Waste, Spears" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,3" DispPosition="16" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="True" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False" WeightImperial="0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0" WeightMetric="0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0" NominalSizeNPS="1-1/2,2,3,4,6,8,10,12,14,16,18,20,24" NominalSizeDN="40,50,80,100,150,200,250,300,350,400,450,500,600">
         <SizeData BDID="24230681466511146" Size="1.5x1.5" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="1-1/2" NominalSizeDN="40" OrderNumber="LW-015" />
@@ -46148,7 +46152,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="PVC Stock (Vent)" type="IMPERIAL" Id="26" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="67d63bdc-2f33-4785-bbcd-99834f6d2d3b" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="PVC Stock (Vent)" type="IMPERIAL" Id="26" InVisibility="" IsHangerNeeded="False" SystemUniqueId="67d63bdc-2f33-4785-bbcd-99834f6d2d3b" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, PVC Sch 40 DWV Stock-1" ID="24228942131895111" length="20" PreferredJunctionType="Tee" Material="Charlotte PVC Sch40" oldMat="" sizeRange="1.25,1.5,2,3,4,5,6,8,10,12,14,16" manufacturer="Charlotte" path="\imperial\pipes\charlotte\pvc dwv pipe sch40 pe\pvc\sch40\" icon="clt pvc sch40 dwv pipe 20 ft pexpe.rfa" description="Pipe, PVC Sch 40 DWV" descriptionType="Pipe, PVC Sch 40 DWV" ConnDesc="106" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="True" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2422894213189511145" Size="1.25x1.25" WeightImperial="0.4240" WeightMetric="0.1920" NominalSizeNPS="1-1/4" NominalSizeDN="32" OrderNumber="PVC-7100-20" />
@@ -46248,7 +46252,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Sch 80 BW - Seamless" type="IMPERIAL" Id="6" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="53804046-d7b4-4c76-af34-796f9120521a" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="Sch 80 BW - Seamless" type="IMPERIAL" Id="6" InVisibility="" SystemUniqueId="53804046-d7b4-4c76-af34-796f9120521a" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Carbon-Steel" isFitting="True">
       <pipeTypeItems name="Pipe, BEVxBEV Sch 80, A106 Seamless Gr B-1" ID="243954429005111" length="20" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 80" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,24" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs sch 80 pipe bw\carbon steel\sch80\" icon="pipe mill list cs sch 80 a53 seamless gr-b pipe bw x bw.rfa" description="Pipe, BEVxBEV Sch 80, A106 Seamless Gr B" descriptionType="Pipe, BEVxBEV Sch 80, A106 Seamless Gr B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" duplicatefrom="Pipe, BEVxBEV Sch 80, A53 Seamless Gr B" displayPosition="1,0" DispPosition="2" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395442900511137" Size="0.125x0.125" WeightImperial="0.3145" WeightMetric="0.4681" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -47853,7 +47857,7 @@
     </Fittings>
     <Fittings name="CustomContent" IsCustomContent="True" isFitting="True" />
   </SystemDef>
-  <SystemDef name="Hiland - Steam Valves" type="IMPERIAL" Id="60" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="b8fdd828-b976-4816-9529-1caea04aae91" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Hiland - Steam Valves" type="IMPERIAL" Id="60" InVisibility="" IsHangerNeeded="False" SystemUniqueId="b8fdd828-b976-4816-9529-1caea04aae91" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Steam 2.5&quot; and Up" isFitting="True">
       <pipeTypeItems name="Pipe, BEVxBEV Sch 40, A106 Seamless Gr B-1" ID="243926129055111" length="20.9167" PreferredJunctionType="Tee" Material="Pipe Mill List CS Std Wt" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,4.5,5,6,7,8,9,10,11,12,14,16,18,20,24,26,28,30,32,34,36,42,48" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs std wt pipe bw\carbon steel\std\" icon="pipe mill list cs std wt a53 seamless gr-b pipe bw x bw.rfa" description="*Pipe, Sch 40, A106 Seamless Gr B" descriptionType="*Pipe, Sch 40, A106 Seamless Gr B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" duplicatefrom="Pipe, BEVxBEV Sch 40, A53 Seamless Gr-B-1" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24392612905511137" Size="0.125x0.125" WeightImperial="0.2447" WeightMetric="0.3642" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -49552,7 +49556,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Hiland - Heating/Chilled Valves" type="IMPERIAL" Id="61" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="9e938e01-7d44-4636-9f7e-0dba1739e4aa" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Hiland - Heating/Chilled Valves" type="IMPERIAL" Id="61" InVisibility="" IsHangerNeeded="False" SystemUniqueId="9e938e01-7d44-4636-9f7e-0dba1739e4aa" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True" />
     <Fittings name="Valves" isValve="True">
       <Valves>
@@ -49653,7 +49657,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="FS 3000# Sch 40" type="IMPERIAL" Id="21" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="81fb7ff7-1aab-4d77-befc-b585e04bfbf1" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="FS 3000# Sch 40" type="IMPERIAL" Id="21" InVisibility="" IsHangerNeeded="False" SystemUniqueId="81fb7ff7-1aab-4d77-befc-b585e04bfbf1" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, PLNxPLN Sch 40, A53 Type F Gr B-1" ID="243950228855111" length="20" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 40" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,5,6,8,10,12,14,16,18,20,24,32,34,36" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs sch 40 pipe thrd\carbon steel\sch40\" icon="pipe mill list cs sch 40 a53 erw gr-b pipe mpt x mpt.rfa" description="Pipe, PLNxPLN Sch 40, A53 Type F Gr B" descriptionType="Pipe, PLNxPLN Sch 40, A53 Type F Gr B" ConnDesc="120" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395022885511137" Size="0.125x0.125" WeightImperial="0.2500" WeightMetric="0.3721" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -50233,7 +50237,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="FS 3000# Sch 40 Seamless" type="IMPERIAL" Id="22" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="ce6bc9fc-ba98-462a-888c-6a7917bff84b" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="FS 3000# Sch 40 Seamless" type="IMPERIAL" Id="22" InVisibility="" IsHangerNeeded="False" SystemUniqueId="ce6bc9fc-ba98-462a-888c-6a7917bff84b" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Pipe, Sch 40, A106 Seamless Gr B" ID="243925729055111" length="20" PreferredJunctionType="Tee" Material="Pipe Mill List CS Std Wt" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,4.5,5,6,7,8,9,10,11,12,14,16,18,20,24,26,28,30,32,34,36,42,48" manufacturer="Pipe Mill list" path="\imperial\pipes\pipe mill list\cs std wt pipe bw\carbon steel\std\" icon="pipe mill list cs std wt a106 seamless gr-b pipe bw x bw.rfa" description="Pipe, Sch 40, A106 Seamless Gr B" descriptionType="Pipe, Sch 40, A106 Seamless Gr B" ConnDesc="120" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False" WeightImperial="0.2447,0.4248,0.5676,0.8510,1.1310,1.6790,2.2730,2.7180,3.6530,5.7930,7.5760,9.1090,10.7900,12.5300,14.6200,18.9700,23.5700,28.5500,33.9000,40.4800,45.5500,49.5600,54.5700,62.5800,70.5900,78.6000,0.0,94.6200,102.6000,110.6000,118.6000,126.7000,134.7000,142.7000,0.0,0.0,166.7000,190.7000,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0" WeightMetric="0.3642,0.6322,0.8448,1.2666,1.6833,2.4989,3.3829,4.0452,5.4368,8.6218,11.2755,13.5571,16.0589,18.6486,21.7592,28.2334,35.0796,42.4914,50.4539,60.2471,67.7928,73.7610,81.2174,93.1389,105.0603,116.9817,0.0,140.8245,152.7013,164.6078,176.5144,188.5697,200.4763,212.3828,0.0,0.0,248.1024,283.8220,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0" NominalSizeNPS="1/8,1/4,3/8,1/2,3/4,1,1-1/4,1-1/2,2,2-1/2,3,3-1/2,4,4-1/2,5,6,7,8,9,10,11,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,48,54,60,66,72,78,84,90,96,102,108,120,144" NominalSizeDN="6,8,10,15,20,25,32,40,50,65,80,90,100,120,125,150,175,200,225,250,275,300,350,400,450,500,550,600,650,700,750,800,850,900,950,1000,1050,1200,1350,1500,1700,1800,1950,2100,2250,2400,2550,2700,3000,3600">
         <SizeData BDID="24392572905511137" Size="0.125x0.125" WeightImperial="0.2447" WeightMetric="0.3642" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -50847,7 +50851,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="QTC, PROGEF, PP Fusion, George Fischer" type="IMPERIAL" Id="62" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="ccf8b298-a5a4-4c59-a58f-77458ad70301" HangerDisabledFor="tony.hagerman@questec.us">
+  <SystemDef name="QTC, PROGEF, PP Fusion, George Fischer" type="IMPERIAL" Id="62" InVisibility="" IsHangerNeeded="False" SystemUniqueId="ccf8b298-a5a4-4c59-a58f-77458ad70301" HangerDisabledFor="tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="QTC, PROGEF, PP Fusion, George Fischer" ID="24256985155145111" length="10" PreferredJunctionType="Tee" Material="" oldMat="" sizeRange="0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,4,4.5,5,6,7,8,9,10,11,12,14,16" manufacturer="George Fischer" path="\imperial\pipes\george fischer\progef pp-h pipes b-fusion\poly pro\pressure\" icon="gf pp-h 167-480-7 standard pipe sdr11 fuswxfusw.rfa" description="Beta PP-H 100, George Fischer" descriptionType="Beta PP-H 100, George Fischer" ConnDesc="122" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2425698515514511139" Size="0.375x0.375" WeightImperial="0.0538" WeightMetric="0.0244" NominalSizeNPS="3/8" NominalSizeDN="10" OrderNumber="167-480-710" />
@@ -51129,7 +51133,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Staimless Socket Weld, Cardinal UHP" type="IMPERIAL" Id="63" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="46552dd3-e3a3-4f97-80a6-ed469529c366" HangerDisabledFor="tony.hagerman@questec.us">
+  <SystemDef name="Staimless Socket Weld, Cardinal UHP" type="IMPERIAL" Id="63" InVisibility="" IsHangerNeeded="False" SystemUniqueId="46552dd3-e3a3-4f97-80a6-ed469529c366" HangerDisabledFor="tony.hagerman@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Stainless SS316L, Socket Weld, Cardinal UHP" ID="24199934115615111" length="10" PreferredJunctionType="Tee" Material="Cardinal SS316L" oldMat="" sizeRange="0.25,0.375,0.5,0.75,1,1.5,2" manufacturer="Cardinal UHP" path="\imperial\pipes\cardinal uhp\ss uhp tube ow\stainless steel\tubing\" icon="cardinal uhp ss316l t50 smls pipe owxow.rfa" description="Pipe, Stainless SS316L, Socket Weld, Cardinal UHP" descriptionType="Pipe, Stainless SS316L, Socket Weld, Cardinal UHP" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="1,1" DispPosition="7" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False" WeightImperial="0.0800,0.1300,0.2400,0.4800,0.6500,1.0000,1.3400" WeightMetric="0.0362,0.0589,0.1088,0.2177,0.2948,0.4535,0.6078" NominalSizeNPS="1/4,3/8,1/2,3/4,1,1-1/2,2" NominalSizeDN="8,10,15,20,25,40,50">
         <SizeData BDID="2419993411561511138" Size="0.25x0.25" WeightImperial="0.0800" WeightMetric="0.0362" NominalSizeNPS="1/4" NominalSizeDN="8" OrderNumber="04035T50" />
@@ -51252,7 +51256,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Sch 40 BW" type="IMPERIAL" Id="71" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="0cd8420c-8227-4576-acbb-d2b5b64c8d87" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="Sch 40 BW" type="IMPERIAL" Id="71" InVisibility="" SystemUniqueId="0cd8420c-8227-4576-acbb-d2b5b64c8d87" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Carbon-Steel" isFitting="True">
       <pipeTypeItems name="Pipe, BEVxBEV Sch 40, A53 Type E Gr B" ID="243926029055111" length="20.91667" PreferredJunctionType="Tee" Material="Pipe Mill List CS Std Wt" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5,4,4.5,5,6,7,8,9,10,11,12,14,16,18,20,24,26,28,30,32,34,36,42,48" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs std wt pipe bw\carbon steel\std\" icon="pipe mill list cs std wt a53 erw gr-b pipe bw x bw.rfa" description="*Pipe, Sch 40, A53 Type E Gr B" descriptionType="*Pipe, Sch 40, A53 Type E Gr B" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24392602905511137" Size="0.125x0.125" WeightImperial="0.2447" WeightMetric="0.3642" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
@@ -54555,7 +54559,7 @@
       <Union />
     </Fittings>
   </SystemDef>
-  <SystemDef name="Integrity Fusion HDPE" type="IMPERIAL" Id="65" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="00fb5f92-0aea-40e4-b835-4c270225910f" HangerDisabledFor="caleb.luebbering@questec.us">
+  <SystemDef name="Integrity Fusion HDPE" type="IMPERIAL" Id="65" InVisibility="" IsHangerNeeded="False" SystemUniqueId="00fb5f92-0aea-40e4-b835-4c270225910f" HangerDisabledFor="caleb.luebbering@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Integrity Fusion HDPE SDR 11" ID="24258074156815111" length="10" PreferredJunctionType="Tee" Material="Ferguson HDPE" oldMat="" sizeRange="0.5,0.75,1,1.25,1.5,2,3,4,5,6,7,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36" manufacturer="Integrity" path="\imperial\pipes\ferguson\hdpe ips pipe fusw\hdpe\sdr\" icon="hdpe pe4710 ips pipe sdr 11 fuswxfusw.rfa" description="Pipe, Integrity HDPE SDR 11" descriptionType="Pipe, Integrity HDPE SDR 11" ConnDesc="122" ExtraField="" FlangedType="Flat Face" displayPosition="0,2" DispPosition="11" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2425807415681511140" Size="0.5x0.5" WeightImperial="0.0800" WeightMetric="0.0362" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="DR-11" />
@@ -54699,7 +54703,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Cardinal UHP" type="IMPERIAL" Id="66" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="f9680431-2f40-46b8-9918-dec3a2d62fe5" HangerDisabledFor="caleb.luebbering@questec.us">
+  <SystemDef name="Cardinal UHP" type="IMPERIAL" Id="66" InVisibility="" IsHangerNeeded="False" SystemUniqueId="f9680431-2f40-46b8-9918-dec3a2d62fe5" HangerDisabledFor="caleb.luebbering@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="Cardinal UHP" ID="24200011115625111" length="20" PreferredJunctionType="Tee" Material="Cardinal SS316L" oldMat="" sizeRange="0.25,0.375,0.5,0.75,1" manufacturer="Cardinal UHP" path="\imperial\pipes\cardinal uhp\ss uhp coaxial tube ow\stainless steel\tubing" icon="cardinal uhp ss316l cx-t50 smls pipe owxow.rfa" description="Pipe, Cardinal SS316L T50" descriptionType="Pipe, Cardinal SS316L T50" ConnDesc="102" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="True" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="True" IsJointReq="False">
         <SizeData BDID="2420001111562511138" Size="0.25x0.25" WeightImperial="0.0" WeightMetric="0.0" NominalSizeNPS="1/4" NominalSizeDN="8" OrderNumber="CX0408T50" />
@@ -54751,7 +54755,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="ACR Capped &amp; Clean (New)" type="IMPERIAL" Id="67" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="e4c2c3f7-0a2a-4c26-a003-ab5dfdb5fcd3" HangerDisabledFor="david.scofield@questec.us,stephen.varner@questec.us">
+  <SystemDef name="ACR Capped &amp; Clean (New)" type="IMPERIAL" Id="67" InVisibility="" IsHangerNeeded="False" SystemUniqueId="e4c2c3f7-0a2a-4c26-a003-ab5dfdb5fcd3" HangerDisabledFor="david.scofield@questec.us,stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="ACR Copper Tube-2" ID="24196873113725111" length="20" PreferredJunctionType="Tee" Material="Mueller-Ind Copper" oldMat="" sizeRange="0.125,0.1875,0.25,0.3125,0.375,0.5,0.625,0.75,0.875,1.125,1.375,1.625" manufacturer="Mueller-Ind" path="\imperial\pipes\mueller-ind\cu acr tube solder\copper\acr\" icon="mueller-ind cu refrigeration soft coil x100ft pexpe.rfa" description="ACR COPPER TUBE                                    REFRIG SIZES" descriptionType="ACR Copper Tubing, Capped &amp; Clean (Pipe Size = O.D.)" ConnDesc="109" ExtraField="" FlangedType="Flat Face" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2419687311372511137" Size="0.125x0.125" WeightImperial="0.0350" WeightMetric="0.0160" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="ACR-SOFT-100" />
@@ -55190,7 +55194,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Northland" type="IMPERIAL" Id="68" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="dcea7089-3f4b-40d1-8427-3c1655ab0616" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Northland" type="IMPERIAL" Id="68" InVisibility="" IsHangerNeeded="False" SystemUniqueId="dcea7089-3f4b-40d1-8427-3c1655ab0616" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True" />
     <Fittings name="Valves" isValve="True" />
     <Fittings name="Accessories" />
@@ -55198,7 +55202,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Northland Valves" type="IMPERIAL" Id="73" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="0fe71a12-55db-4415-842a-58bdcb2ac643" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Northland Valves" type="IMPERIAL" Id="73" InVisibility="" IsHangerNeeded="False" SystemUniqueId="0fe71a12-55db-4415-842a-58bdcb2ac643" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True" />
     <Fittings name="Valves" isValve="True">
       <Normal>
@@ -55213,7 +55217,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="Uponor Pex A" type="IMPERIAL" Id="69" InVisibility="" IsHangerNeeded="False" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="774e2b32-4aee-4d3e-8668-422fa7af2293" HangerDisabledFor="stephen.varner@questec.us">
+  <SystemDef name="Uponor Pex A" type="IMPERIAL" Id="69" InVisibility="" IsHangerNeeded="False" SystemUniqueId="774e2b32-4aee-4d3e-8668-422fa7af2293" HangerDisabledFor="stephen.varner@questec.us">
     <Fittings name="Fittings" isFitting="True">
       <pipeTypeItems name="*Pipe, Aquapex Uponor Straight White" ID="24130760313765711" length="20" PreferredJunctionType="Tee" Material="Uponor Polyethylene" oldMat="" sizeRange="0.5,0.75,1,1.25,1.5,2,2.5,3" manufacturer="Uponor" path="\imperial\pipes\uponor\polyethylene pex tubing\polyethylene\pressure" icon="uponor polyethylene aquapex straight white pipe 20ft pex x pex.rfa" description="*Pipe, Aquapex Uponor Straight White" descriptionType="*Pipe, Aquapex Uponor Straight White" ConnDesc="124" ExtraField="" FlangedType="Flat Face" displayPosition="4,2" DispPosition="15" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="2413076031376571140" Size="0.5x0.5" WeightImperial="1.4000" WeightMetric="0.6350" NominalSizeNPS="1/2" NominalSizeDN="15" OrderNumber="F1930500" />
@@ -55521,7 +55525,7 @@
     <Fittings name="BuildingLayout" />
     <Fittings name="CustomContent" IsCustomContent="True" />
   </SystemDef>
-  <SystemDef name="THD MI 150#" type="IMPERIAL" Id="72" InVisibility="" IsSmartSystem="False" IsGainSightManufInfo="False" SystemUniqueId="242d9989-e921-4ca6-aa4c-abc061e7b23b" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
+  <SystemDef name="THD MI 150#" type="IMPERIAL" Id="72" InVisibility="" SystemUniqueId="242d9989-e921-4ca6-aa4c-abc061e7b23b" HangerDisabledFor="judy_miller@trimble.com,2019@construct.com,stephen.varner@questec.us">
     <Fittings name="Threaded" isFitting="True">
       <pipeTypeItems name="Pipe, THDxTHD Sch 40, A53 Type F Gr-B-8" ID="243950228855111" length="20.91667" PreferredJunctionType="Tee" Material="Pipe Mill List CS Sch 40" oldMat="" sizeRange="0.125,0.25,0.375,0.5,0.75,1,1.25,1.5,2,2.5,3,3.5*,4*,5*,6*,8*,10*,12*,14*,16*,18*,20*,24*,32*,34*,36*" manufacturer="Pipe Mill List" path="\imperial\pipes\pipe mill list\cs sch 40 pipe thrd\carbon steel\sch40\" icon="pipe mill list cs sch 40 a53 erw gr-b pipe mpt x mpt.rfa" description="Pipe, Sch 40, A53 Type F Gr B" descriptionType="Pipe, Sch 40, A53 Type F Gr B" ConnDesc="104" ExtraField="" displayPosition="0,0" DispPosition="1" IsJointNeeded="False" IsMechJointNeeded="False" IsFerruleJointNeeded="False" IsBendable="False" DefaultBendRadius="5x" ReverseFlow="False" ServiceType="" ServiceTypeColor="" SystemClassification="" LineWeight="" LinePattern="" IsCoaxial="False" IsJointReq="False">
         <SizeData BDID="24395022885511137" Size="0.125x0.125" WeightImperial="0.2500" WeightMetric="0.3721" NominalSizeNPS="1/8" NominalSizeDN="6" OrderNumber="N/A" />
